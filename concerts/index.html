@@ -190,6 +190,12 @@
             padding: 1.5rem;
         }
         #artist-modal.open { display: flex; animation: fadeIn 0.3s ease; }
+        #artist-modal, #artist-modal p, #artist-modal h3, #artist-modal div, #artist-modal button {
+            color: #FFFFFF !important;
+        }
+        #artist-modal button.btn-copper {
+            color: #FFFFFF !important;
+        }
 
         /* Custom Floating Language Widget */
         .lang-widget-container {
@@ -597,7 +603,7 @@
                     </div>
 
                     <!-- Andreas Frölich -->
-                    <div class="artist-card p-6 flex flex-col justify-between" onclick="openArtistModal('Andreas Frölich', 'Hochschule für Musik und Tanz Köln', 'Germany', 'andreas.png', 'Professor at the Cologne University of Music, Andreas Frölich has won prizes at major international competitions including Senigallia and Maria Canals.', 'https://www.youtube.com/embed/Zx_in3Rqqlw')">
+                    <div class="artist-card p-6 flex flex-col justify-between" onclick="openArtistModal('Andreas Frölich', 'Hochschule für Musik und Tanz Köln', 'Germany', 'andreas.png', 'Professor at the University of Music and Dance in Cologne and on the faculty of the Yehudi Menuhin School in London, Andreas Frölich has won top prizes at major international competitions, including Senigallia, Dino Ciani (Milan), Finale Ligure, and Vienna.', 'https://www.youtube.com/embed/Zx_in3Rqqlw')">
                         <div>
                             <div class="overflow-hidden mb-6 aspect-[4/5] bg-stone-800">
                                 <img src="andreas.png" alt="andreas" class="w-full h-full object-cover hover:scale-105 transition duration-500" onerror="this.src='https://placehold.co/600x800/D4A373/1B2A27?text=andreas.png'">
@@ -641,6 +647,34 @@
                         </button>
                     </div>
 
+                </div>
+
+                <!-- JURY CONCERT PROGRAMME HIGHLIGHTS -->
+                <div class="bg-forest/60 p-8 md:p-12 rounded-sm border border-copper/20 mb-20">
+                    <h3 class="serif text-3xl italic text-copper mb-2 text-center" data-i18n="jury_prog_heading">Programme Highlights</h3>
+                    <p class="text-xs uppercase tracking-widest text-stone-300 text-center mb-6" data-i18n="jury_prog_sub">Works of Beethoven, Chopin, Liszt, Gershwin and more.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 text-center">
+                        <div class="p-4 bg-forest border border-copper/20 cursor-pointer hover:border-copper transition" onclick="toggleProgDetail('jprog1')">
+                            <span class="text-copper uppercase text-[10px] tracking-widest block font-bold mb-1" data-i18n="comp_label">Composer</span>
+                            <h5 class="serif text-xl font-bold text-copper">BEETHOVEN</h5>
+                            <p id="jprog1" class="text-xs text-stone-300 mt-2 hidden" data-i18n="jp1_desc">Selected works</p>
+                        </div>
+                        <div class="p-4 bg-forest border border-copper/20 cursor-pointer hover:border-copper transition" onclick="toggleProgDetail('jprog2')">
+                            <span class="text-copper uppercase text-[10px] tracking-widest block font-bold mb-1" data-i18n="comp_label">Composer</span>
+                            <h5 class="serif text-xl font-bold text-copper">CHOPIN</h5>
+                            <p id="jprog2" class="text-xs text-stone-300 mt-2 hidden" data-i18n="jp2_desc">Selected works</p>
+                        </div>
+                        <div class="p-4 bg-forest border border-copper/20 cursor-pointer hover:border-copper transition" onclick="toggleProgDetail('jprog3')">
+                            <span class="text-copper uppercase text-[10px] tracking-widest block font-bold mb-1" data-i18n="comp_label">Composer</span>
+                            <h5 class="serif text-xl font-bold text-copper">LISZT</h5>
+                            <p id="jprog3" class="text-xs text-stone-300 mt-2 hidden" data-i18n="jp3_desc">Selected works</p>
+                        </div>
+                        <div class="p-4 bg-forest border border-copper/20 cursor-pointer hover:border-copper transition" onclick="toggleProgDetail('jprog4')">
+                            <span class="text-copper uppercase text-[10px] tracking-widest block font-bold mb-1" data-i18n="comp_label">Composer</span>
+                            <h5 class="serif text-xl font-bold text-copper">GERSHWIN &amp; MORE</h5>
+                            <p id="jprog4" class="text-xs text-stone-300 mt-2 hidden" data-i18n="jp4_desc">Selected works &amp; more</p>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- YOUNG TALENT SPOTLIGHT - MARGHERITA -->
@@ -857,6 +891,12 @@
                 p2_desc: "Gaspard de la nuit",
                 p3_desc: "Three Preludes",
                 p4_desc: "Paganini Variations",
+                jury_prog_heading: "Programme Highlights",
+                jury_prog_sub: "Works of Beethoven, Chopin, Liszt, Gershwin and more.",
+                jp1_desc: "Selected works",
+                jp2_desc: "Selected works",
+                jp3_desc: "Selected works",
+                jp4_desc: "Selected works & more",
                 young_talent_badge: "SPECIAL GUEST - YOUNG TALENT",
                 daniel_title: "Daniel Bertomeu · Spain · 17",
                 daniel_desc: "First prizewinner of important competitions in Europe (such as the César Franck Competition, Spanish Composers, MozArte, and Piano Talents). Currently maintaining an active concert schedule in Spain and abroad, and a student of Philippe Raskin.",
@@ -930,6 +970,12 @@
                 p2_desc: "Gaspard de la nuit",
                 p3_desc: "Trois Préludes",
                 p4_desc: "Variations Paganini",
+                jury_prog_heading: "Faits Saillants du Programme",
+                jury_prog_sub: "Œuvres de Beethoven, Chopin, Liszt, Gershwin et plus encore.",
+                jp1_desc: "Œuvres choisies",
+                jp2_desc: "Œuvres choisies",
+                jp3_desc: "Œuvres choisies",
+                jp4_desc: "Œuvres choisies et plus encore",
                 young_talent_badge: "INVITÉ SPÉCIAL - JEUNE TALENT",
                 daniel_title: "Daniel Bertomeu · Espagne · 17",
                 daniel_desc: "Premier prix de concours importants en Europe (Concours César Franck, Compositeurs Espagnols, MozArte, Piano Talents). Actuellement en tournée active et étudiant de Philippe Raskin.",
@@ -1003,6 +1049,12 @@
                 p2_desc: "Gaspard de la nuit",
                 p3_desc: "Drie Preludes",
                 p4_desc: "Paganini Variaties",
+                jury_prog_heading: "Programmahoogtepunten",
+                jury_prog_sub: "Werken van Beethoven, Chopin, Liszt, Gershwin en meer.",
+                jp1_desc: "Geselecteerde werken",
+                jp2_desc: "Geselecteerde werken",
+                jp3_desc: "Geselecteerde werken",
+                jp4_desc: "Geselecteerde werken & meer",
                 young_talent_badge: "SPECIALE GAST - JONG TALENT",
                 daniel_title: "Daniel Bertomeu · Spanje · 17",
                 daniel_desc: "Eerste prijsprijswinnaar van belangrijke competities in Europa (zoals de César Franck Competitie, Spaanse Componisten, MozArte, Piano Talents). Studeert bij Philippe Raskin.",
@@ -1076,6 +1128,12 @@
                 p2_desc: "Gaspard de la nuit",
                 p3_desc: "Drei Präludien",
                 p4_desc: "Paganini-Variationen",
+                jury_prog_heading: "Programm-Highlights",
+                jury_prog_sub: "Werke von Beethoven, Chopin, Liszt, Gershwin und mehr.",
+                jp1_desc: "Ausgewählte Werke",
+                jp2_desc: "Ausgewählte Werke",
+                jp3_desc: "Ausgewählte Werke",
+                jp4_desc: "Ausgewählte Werke und mehr",
                 young_talent_badge: "SONDERGAST - JUNGES TALENT",
                 daniel_title: "Daniel Bertomeu · Spanien · 17",
                 daniel_desc: "Erster Preisträger bedeutender europäischer Wettbewerbe (César Franck Wettbewerb, Spanische Komponisten, MozArte, Piano Talents). Student von Philippe Raskin.",
@@ -1149,6 +1207,12 @@
                 p2_desc: "Gaspard de la nuit",
                 p3_desc: "Tre Preludi",
                 p4_desc: "Variazioni Paganini",
+                jury_prog_heading: "Punti Salienti del Programma",
+                jury_prog_sub: "Brani di Beethoven, Chopin, Liszt, Gershwin e altro ancora.",
+                jp1_desc: "Brani selezionati",
+                jp2_desc: "Brani selezionati",
+                jp3_desc: "Brani selezionati",
+                jp4_desc: "Brani selezionati e altro ancora",
                 young_talent_badge: "OSPITE SPECIALE - GIOVANE TALENTO",
                 daniel_title: "Daniel Bertomeu · Spagna · 17",
                 daniel_desc: "Primo premio in importanti concorsi europei (César Franck, Compositori Spagnoli, MozArte, Piano Talents). Studente di Philippe Raskin.",
@@ -1222,6 +1286,12 @@
                 p2_desc: "Gaspard de la nuit",
                 p3_desc: "Tres Preludes",
                 p4_desc: "Variaciones Paganini",
+                jury_prog_heading: "Obras Destacadas del Programa",
+                jury_prog_sub: "Obras de Beethoven, Chopin, Liszt, Gershwin y más.",
+                jp1_desc: "Obras seleccionadas",
+                jp2_desc: "Obras seleccionadas",
+                jp3_desc: "Obras seleccionadas",
+                jp4_desc: "Obras seleccionadas y más",
                 young_talent_badge: "INVITADO ESPECIAL - JOVEN TALENTO",
                 daniel_title: "Daniel Bertomeu · España · 17",
                 daniel_desc: "Primer premio en importantes concursos europeos (César Franck, Compositores Españoles, MozArte, Piano Talents). Estudiante de Philippe Raskin.",
