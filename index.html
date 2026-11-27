@@ -207,6 +207,29 @@ color: var(--forest);
 }
 .social-circle-footer svg { width: 22px; height: 22px; }
 
+/* Partner Logo Uniform Grid Items */
+.partner-item {
+width: 165px;
+height: 85px;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 0.5rem;
+transition: transform 0.3s ease, opacity 0.3s ease;
+opacity: 0.9;
+}
+a.partner-item:hover {
+transform: scale(1.06);
+opacity: 1;
+}
+.partner-item img {
+max-width: 100%;
+max-height: 100%;
+width: auto;
+height: auto;
+object-fit: contain;
+}
+
 /* Custom Floating Language Widget Styling */
 .lang-widget-container {
 position: fixed;
@@ -486,10 +509,90 @@ Your browser does not support the video tag.
 
 <!-- Partners Section -->
 <div class="py-24 px-8 border-t border-forest/5 bg-white">
-<div class="max-w-[1400px] mx-auto text-center">
-<h4 class="text-stone-400 uppercase tracking-[0.4em] text-[8px] font-bold mb-12" data-i18n="partners_title">Our Partners</h4>
-<div class="flex justify-center items-center">
-<img src="/Partners.png" alt="Official Partners of César Franck International Piano Competition" class="w-full max-w-5xl h-auto object-contain opacity-85 hover:opacity-100 transition duration-700" onerror="this.src='https://via.placeholder.com/1200x200?text=Partners+Image+Logo+Strip'">
+<div class="max-w-[1100px] mx-auto text-center">
+<h4 class="text-stone-400 uppercase tracking-[0.4em] text-[8px] font-bold mb-14" data-i18n="partners_title">Our Partners</h4>
+<div class="flex flex-wrap justify-center items-center gap-x-10 gap-y-10">
+
+  <!-- 1. BNP Paribas Fortis -->
+  <a href="https://www.bnpparibasfortis.be/nl/public/particulieren" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="BNP Paribas Fortis">
+    <img src="/partner1.png" alt="BNP Paribas Fortis">
+  </a>
+
+  <!-- 2. Cultuurraad Kraainem -->
+  <a href="https://cultuurraadkraainem.com" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="Cultuurraad Kraainem">
+    <img src="/partner2.png" alt="Cultuurraad Kraainem">
+  </a>
+
+  <!-- 3. De Lijsterbes -->
+  <a href="https://www.delijsterbes.be/nl" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="De Lijsterbes">
+    <img src="/partner3.png" alt="De Lijsterbes">
+  </a>
+
+  <!-- 4. Stichting Robus (no link) -->
+  <div class="partner-item">
+    <img src="/partner4.png" alt="Stichting Robus">
+  </div>
+
+  <!-- 5. Kraainem -->
+  <a href="https://www.kraainem.be/fr" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="Gemeente Kraainem">
+    <img src="/partner5.png" alt="Kraainem">
+  </a>
+
+  <!-- 6. Cap sur la musique -->
+  <a href="https://capsurlamusique.be" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="Cap sur la musique">
+    <img src="/partner6.png" alt="Cap sur la musique">
+  </a>
+
+  <!-- 7. Temmerman -->
+  <a href="https://www.temmermanconfiserie.com/en/home/" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="Temmerman Confiserie">
+    <img src="/partner7.png" alt="Temmerman">
+  </a>
+
+  <!-- 8. Pianos Sibret -->
+  <a href="https://www.pianos-sibret.be" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="Pianos Sibret">
+    <img src="/partner8.png" alt="Pianos Sibret">
+  </a>
+
+  <!-- 9. The New Inn Brasserie -->
+  <a href="https://thenewinnbrasserie.be/en" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="The New Inn Brasserie">
+    <img src="/partner9.png" alt="The New Inn Brasserie">
+  </a>
+
+  <!-- 10. De Rand -->
+  <a href="https://www.derand.be/nl" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="De Rand">
+    <img src="/partner10.png" alt="De Rand">
+  </a>
+
+  <!-- 11. B&B Hotel Brussels Airport -->
+  <a href="https://www.hotel-bb.com/en/hotel/brussels-airport" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="B&B Hotel Brussels Airport">
+    <img src="/partner11.png" alt="B&B Hotel Brussels Airport">
+  </a>
+
+  <!-- 12. Publiek -->
+  <a href="https://www.bistro-publiek.be" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="Bistro Publiek">
+    <img src="/partner12.png" alt="Publiek">
+  </a>
+
+  <!-- 13. Le Chemin des Vignes -->
+  <a href="https://www.stockelvillage.be/shops/chemin-des-vignes" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="Le Chemin des Vignes">
+    <img src="/partner13.png" alt="Le Chemin des Vignes">
+  </a>
+
+  <!-- 14. Conseil Culturel Francophone de Kraainem -->
+  <a href="https://ccfk-1950.be" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="Conseil Culturel Francophone de Kraainem">
+    <img src="/partner14.png" alt="Conseil Culturel Francophone de Kraainem">
+  </a>
+
+  <!-- 15. Adopt (no link) -->
+  <div class="partner-item">
+    <img src="/partner15.png" alt="Adopt">
+  </div>
+
+  <!-- 16. Alink Argerich Foundation -->
+  <a href="https://www.alink-argerich.org" target="_blank" rel="noopener noreferrer" class="partner-item" aria-label="Alink Argerich Foundation">
+    <img src="/partner16.png" alt="Alink Argerich Foundation">
+  </a>
+
 </div>
 </div>
 </div>
@@ -758,7 +861,7 @@ mission_title: "Excelencia Artística y Educación",
 mission_p1: "Fundado en 2013 por la pintora belga Magda Calleeuw y el pianista Philippe Raskin, el CFIPC busca alentar a las nuevas generaciones de jóvenes pianistas a trascender sus capacidades mediante una plataforma internacional.",
 mission_p2: "Con 70 participantes de más de 25 países y un jurado de prestigio internacional en 2025, el concurso César Franck se ha consolidado como un referente para jóvenes músicos en todo el mundo.",
 mission_p3: "La integración del concurso, conciertos y programa educativo como evento anual simboliza nuestro compromiso con le avance de la cultura y la educación.",
-venue_h1: "Sede del Concorso", <!-- fallback -->
+venue_h1: "Sede del Concorso",
 venue_h2: "y Conciertos",
 venue_location_label: "Ubicación",
 venue_address: "Lijsterbessenbomenlaan 6,<br>1950 Kraainem BÉLGICA",
