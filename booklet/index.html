@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+    
+<!-- PRIMARY SEO -->
+<title id="meta-title">Competition Booklet | César Franck International Piano Competition</title>
+<meta name="description" content="Official Programme Booklet for the 14th César Franck International Piano Competition (18-21 December 2026) in Brussels, Belgium.">
+<link rel="canonical" href="https://www.cfipc.com/booklet/">
+<meta name="robots" content="index, follow">
+
+<!-- SOCIAL MEDIA (Open Graph) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.cfipc.com/booklet/">
+<meta property="og:title" content="Competition Booklet | CFIPC 2026">
+<meta property="og:description" content="Read the official 2026 Programme Booklet of the 14th César Franck International Piano Competition.">
+<meta property="og:image" content="https://www.cfipc.com/home.png">
+
+<!-- SCRIPTS & FONTS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600;1,700&family=Outfit:wght@200;300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+--forest: #1B2A27;
+--copper: #D4A373;
+--sage: #7D8B7A;
+--parchment: #F2F0E9;
+--dusty-white: #EAE8E1;
+}
+
+body { 
+font-family: 'Outfit', sans-serif; 
+background-color: var(--parchment);
+color: var(--forest);
+-webkit-font-smoothing: antialiased;
+overflow-x: hidden;
+}
+
+h1, h2, h3, .serif { font-family: 'Cormorant Garamond', serif; }
+
+.nav-link {
+letter-spacing: 0.12em;
+font-size: 0.9rem;
+font-weight: 700;
+text-transform: uppercase;
+color: var(--forest);
+transition: all 0.3s ease;
+cursor: pointer;
+padding: 1.5rem 0;
+display: flex;
+align-items: center;
+white-space: nowrap;
+background: none;
+border: none;
+text-decoration: none;
+}
+.nav-link:hover { color: var(--copper); }
+
+.dropdown-container { position: relative; }
+.dropdown-menu {
+position: absolute;
+top: 100%;
+left: 50%;
+transform: translateX(-50%);
+background: var(--parchment);
+border: 1px solid rgba(27, 42, 39, 0.1);
+min-width: 220px;
+display: none;
+box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+z-index: 1000;
+padding: 0.75rem 0;
+}
+
+@media (min-width: 1024px) {
+.dropdown-container:hover .dropdown-menu { display: block; animation: fadeIn 0.3s ease; }
+}
+
+.dropdown-menu.is-visible { display: block !important; }
+
+@keyframes fadeIn { 
+from { opacity: 0; transform: translate(-50%, 10px); } 
+to { opacity: 1; transform: translate(-50%, 0); } 
+}
+
+.dropdown-item {
+display: block;
+padding: 0.8rem 1.5rem;
+font-size: 0.85rem;
+text-transform: uppercase;
+letter-spacing: 0.1em;
+color: var(--forest);
+transition: all 0.2s;
+text-align: center;
+width: 100%;
+background: none;
+border: none;
+cursor: pointer;
+text-decoration: none;
+}
+.dropdown-item:hover { 
+background: var(--forest); 
+color: var(--copper); 
+}
+
+#mobile-nav-overlay {
+position: fixed;
+inset: 0;
+background: var(--forest);
+z-index: 2000;
+display: none;
+flex-direction: column;
+padding: 4rem 2rem;
+overflow-y: auto;
+color: var(--parchment);
+}
+#mobile-nav-overlay.open { display: flex; animation: overlayIn 0.4s ease forwards; }
+
+@keyframes overlayIn { from { opacity: 0; } to { opacity: 1; } }
+
+.mobile-group { margin-bottom: 2.5rem; }
+.mobile-label { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-style: italic; color: var(--copper); margin-bottom: 0.5rem; display: block; border-bottom: 1px solid rgba(212, 163, 115, 0.2); }
+.mobile-link { display: block; padding: 0.75rem 0; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.15em; opacity: 0.8; width: 100%; text-align: left; background: none; border: none; color: inherit; text-decoration: none; }
+
+.brand-logo {
+text-align: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+background: none;
+border: none;
+text-decoration: none;
+}
+
+.logo-image {
+height: 100px;
+width: auto;
+object-fit: contain;
+transition: height 0.3s ease;
+}
+
+@media (min-width: 768px) {
+.logo-image { height: 150px; }
+}
+
+.bg-forest { background-color: var(--forest) !important; }
+.text-copper { color: var(--copper) !important; }
+.btn-copper { background-color: var(--copper); color: white; transition: all 0.3s ease; }
+.btn-copper:hover { background-color: var(--forest); }
+
+.btn-outline-forest {
+border: 1.5px solid var(--forest);
+color: var(--forest);
+background: transparent;
+transition: all 0.3s ease;
+}
+.btn-outline-forest:hover {
+background-color: var(--forest);
+color: var(--copper);
+}
+
+.social-circle-footer {
+width: 44px;
+height: 44px;
+border-radius: 50%;
+border: 1.5px solid var(--copper);
+display: flex;
+align-items: center;
+justify-content: center;
+color: var(--copper);
+transition: all 0.3s ease;
+text-decoration: none;
+background: transparent;
+}
+.social-circle-footer:hover {
+background-color: var(--copper);
+color: var(--forest);
+}
+.social-circle-footer svg { width: 22px; height: 22px; }
+
+/* Custom Floating Language Widget Styling */
+.lang-widget-container {
+position: fixed;
+bottom: 2rem;
+right: 2rem;
+z-index: 9999;
+}
+.lang-toggle-btn {
+background-color: var(--forest);
+color: var(--copper);
+border: 1.5px solid var(--copper);
+width: 50px;
+height: 50px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+cursor: pointer;
+transition: all 0.3s ease;
+}
+.lang-toggle-btn:hover {
+background-color: var(--copper);
+color: var(--forest);
+transform: scale(1.05);
+}
+.lang-dropdown-menu {
+position: absolute;
+bottom: 65px;
+right: 0;
+background: var(--parchment);
+border: 1px solid rgba(212, 163, 115, 0.3);
+box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+border-radius: 4px;
+padding: 0.5rem 0;
+display: none;
+min-width: 150px;
+}
+.lang-dropdown-menu.active {
+display: block;
+animation: fadeIn 0.2s ease;
+}
+.lang-option {
+display: block;
+width: 100%;
+padding: 0.6rem 1rem;
+text-align: left;
+background: none;
+border: none;
+font-family: 'Outfit', sans-serif;
+font-size: 0.85rem;
+font-weight: 600;
+text-transform: uppercase;
+letter-spacing: 0.1em;
+color: var(--forest);
+cursor: pointer;
+transition: all 0.2s;
+}
+.lang-option:hover {
+background: var(--forest);
+color: var(--copper);
+}
+</style>
+</head>
+<body>
+
+<!-- Mobile Navigation Overlay -->
+<div id="mobile-nav-overlay">
+<div class="flex justify-between items-center mb-12">
+<span class="serif italic text-2xl text-parchment">Menu</span>
+<button onclick="toggleMobileMenu()" class="text-copper text-4xl leading-none" aria-label="Close menu">&times;</button>
+</div>
+
+<div class="mobile-group">
+<span class="mobile-label" data-i18n="nav_competition">Competition</span>
+<a href="/rules/" class="mobile-link" data-i18n="nav_rules">Rules</a>
+<a href="/prizes/" class="mobile-link" data-i18n="nav_prizes">Prizes</a>
+<a href="/application/" class="mobile-link" data-i18n="nav_application">Application</a>
+<a href="/jury/" class="mobile-link" data-i18n="nav_jury">Jury</a>
+<a href="/laureates/" class="mobile-link" data-i18n="nav_laureates">Laureates</a>
+</div>
+
+<div class="mobile-group">
+<span class="mobile-label" data-i18n="nav_masterclasses">Masterclasses</span>
+<a href="/winter-masterclass/" class="mobile-link" data-i18n="nav_winter">Winter Masterclass</a>
+<a href="/spring-masterclass/" class="mobile-link" data-i18n="nav_spring">Spring Masterclass</a>
+<a href="https://www.masterclass-volodos.com/" class="mobile-link" target="_blank" data-i18n="nav_volodos">Volodos Masterclass</a>
+</div>
+
+<div class="mobile-group">
+<span class="mobile-label" data-i18n="nav_concerts_label">Concerts</span>
+<a href="/concerts/" class="mobile-link" data-i18n="nav_concerts_link">Concerts</a>
+</div>
+
+<div class="mobile-group">
+<span class="mobile-label" data-i18n="nav_gallery_label">Gallery</span>
+<a href="/media/" class="mobile-link" data-i18n="nav_media">Media</a>
+<a href="/gallery/" class="mobile-link" data-i18n="nav_pictures">Pictures</a>
+</div>
+
+<div class="mobile-group">
+<span class="mobile-label" data-i18n="nav_about_label">About</span>
+<a href="/contact/" class="mobile-link" data-i18n="nav_contact">Contact Us</a>
+<a href="/about/" class="mobile-link" data-i18n="nav_legacy">Legacy</a>
+<a href="/partnership/" class="mobile-link" data-i18n="nav_partners">Partners</a>
+</div>
+
+<a href="/" class="mt-8 text-copper text-sm uppercase tracking-[0.3em] font-bold text-decoration-none" data-i18n="nav_home">Home</a>
+</div>
+
+<!-- Main Navigation Header -->
+<nav class="fixed w-full z-50 bg-[#F2F0E9]/95 backdrop-blur-md border-b border-forest/5">
+<div class="max-w-[1600px] mx-auto px-4 md:px-8">
+<div class="flex justify-between items-center h-32 md:h-48">
+<!-- Left: Competition & Masterclasses -->
+<div class="flex-1 flex justify-start items-center">
+<button class="md:hidden flex flex-col items-center justify-center space-y-1 p-2" onclick="toggleMobileMenu()" aria-label="Open menu">
+<div class="w-6 h-[1.5px] bg-black"></div>
+<div class="w-6 h-[1.5px] bg-black"></div>
+<div class="w-6 h-[1.5px] bg-black"></div>
+</button>
+
+<div class="hidden md:flex items-center space-x-8 lg:space-x-10">
+<div class="dropdown-container">
+<a href="/" class="nav-link" onclick="handleNavClick(event, this)">
+<span data-i18n="nav_competition">Competition</span>
+<svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+</a>
+<div class="dropdown-menu">
+<a href="/rules/" class="dropdown-item" data-i18n="nav_rules">Rules</a>
+<a href="/prizes/" class="dropdown-item" data-i18n="nav_prizes">Prizes</a>
+<a href="/application/" class="dropdown-item" data-i18n="nav_application">Application</a>
+<a href="/jury/" class="dropdown-item" data-i18n="nav_jury">Jury</a>
+<a href="/laureates/" class="dropdown-item" data-i18n="nav_laureates">Laureates</a>
+</div>
+</div>
+<div class="dropdown-container">
+<a href="/winter-masterclass/" class="nav-link" onclick="handleNavClick(event, this)">
+<span data-i18n="nav_masterclasses">Masterclasses</span>
+<svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+</a>
+<div class="dropdown-menu">
+<a href="/winter-masterclass/" class="dropdown-item" data-i18n="nav_winter">Winter Masterclass</a>
+<a href="/spring-masterclass/" class="dropdown-item" data-i18n="nav_spring">Spring Masterclass</a>
+<a href="https://www.masterclass-volodos.com/" class="dropdown-item" target="_blank" data-i18n="nav_volodos">Volodos Masterclass</a>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Center: Logo -->
+<a href="/" class="brand-logo px-2">
+<img src="/Logo26.png" alt="César Franck International Piano Competition Logo" class="logo-image" onerror="this.style.display='none'; document.getElementById('fallback-logo').style.display='block';">
+<div id="fallback-logo" class="hidden text-center">
+<span class="serif italic text-2xl text-copper">CFIPC</span>
+</div>
+</a>
+
+<!-- Right: Concerts, Gallery, About -->
+<div class="flex-1 flex justify-end items-center">
+<div class="hidden md:flex items-center space-x-8 lg:space-x-10">
+<a href="/concerts/" class="nav-link" data-i18n="nav_concerts_link">Concerts</a>
+
+<div class="dropdown-container">
+<a href="/gallery/" class="nav-link" onclick="handleNavClick(event, this)">
+<span data-i18n="nav_gallery">Gallery</span>
+<svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+</a>
+<div class="dropdown-menu">
+<a href="/media/" class="dropdown-item" data-i18n="nav_media">Media</a>
+<a href="/gallery/" class="dropdown-item" data-i18n="nav_pictures">Pictures</a>
+</div>
+</div>
+
+<div class="dropdown-container">
+<a href="/about/" class="nav-link" onclick="handleNavClick(event, this)">
+<span data-i18n="nav_about">About</span>
+<svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+</a>
+<div class="dropdown-menu">
+<a href="/contact/" class="dropdown-item" data-i18n="nav_contact">Contact Us</a>
+<a href="/about/" class="dropdown-item" data-i18n="nav_legacy">Legacy</a>
+<a href="/partnership/" class="dropdown-item" data-i18n="nav_partners">Partners</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+
+<main class="pt-32 md:pt-48">
+<section id="booklet">
+<!-- Page Header Banner -->
+<div class="bg-forest py-20 md:py-24 px-8 text-center">
+<div class="max-w-[900px] mx-auto">
+<p class="text-copper uppercase tracking-[0.4em] text-[10px] md:text-xs font-bold mb-4" data-i18n="booklet_tag">
+14th Edition | 18–21 December 2026
+</p>
+<h1 class="text-copper italic font-bold text-4xl md:text-6xl serif leading-tight mb-6" data-i18n="booklet_title">
+Official Competition Booklet
+</h1>
+<p class="text-stone-300 text-base md:text-lg font-light max-w-2xl mx-auto leading-relaxed" data-i18n="booklet_desc">
+Explore the complete schedule, concert programmes, jury biographies, finalist profiles, and partners of the 2026 César Franck International Piano Competition directly below.
+</p>
+</div>
+</div>
+
+<!-- Embedded PDF Viewer Section -->
+<div class="py-16 md:py-24 px-4 md:px-8 bg-[#F2F0E9]">
+<div class="max-w-[1200px] mx-auto">
+
+<!-- Action Buttons Bar -->
+<div class="flex flex-wrap justify-center md:justify-end items-center gap-4 mb-6">
+<!-- PDF FILE LINK 1 -->
+<a href="/booklet2026.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline-forest inline-flex items-center gap-2 px-6 py-3 text-xs uppercase font-bold tracking-[0.2em] rounded-sm">
+<i data-lucide="external-link" class="w-4 h-4"></i>
+<span data-i18n="booklet_open_tab">Open Fullscreen</span>
+</a>
+<!-- PDF FILE LINK 2 -->
+<a href="/booklet2026.pdf" download class="btn-copper inline-flex items-center gap-2 px-6 py-3 text-xs uppercase font-bold tracking-[0.2em] rounded-sm shadow-md">
+<i data-lucide="download" class="w-4 h-4"></i>
+<span data-i18n="booklet_download">Download PDF</span>
+</a>
+</div>
+
+<!-- Embedded PDF Frame -->
+<div class="w-full bg-[#1B2A27] rounded-sm shadow-2xl overflow-hidden border border-copper/30">
+<!-- PDF FILE LINK 3 (src attribute) -->
+<iframe 
+src="/booklet2026.pdf#view=FitH" 
+title="César Franck International Piano Competition 2026 Booklet" 
+class="w-full h-[75vh] md:h-[85vh] min-h-[550px] border-0 block bg-white">
+</iframe>
+</div>
+
+<!-- Helpful Mobile Note -->
+<p class="text-center text-stone-500 text-xs mt-6 font-light" data-i18n="booklet_mobile_note">
+Viewing on a mobile phone? Tap "Open Fullscreen" above for the smoothest page-by-page reading experience.
+</p>
+
+</div>
+</div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-[#1B2A27] pt-24 pb-12 px-8">
+<div class="max-w-[1400px] mx-auto flex flex-col items-center gap-10">
+<div class="flex gap-6">
+<a href="https://www.facebook.com/cfipc" target="_blank" rel="noopener" class="social-circle-footer" aria-label="Visit CFIPC on Facebook">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+</a>
+<a href="https://www.instagram.com/cfipc_official/" target="_blank" rel="noopener" class="social-circle-footer" aria-label="Visit CFIPC on Instagram">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+</a>
+<a href="mailto:office@cfipc.com" class="social-circle-footer" aria-label="Email CFIPC">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+</a>
+</div>
+<p class="text-[9px] uppercase tracking-[0.3em] font-light text-copper" style="color: var(--copper) !important; opacity: 1;">&copy; THE MUSIC AGENCY 2026</p>
+</div>
+</footer>
+
+<!-- CUSTOM FLOATING LANGUAGE WIDGET -->
+<div class="lang-widget-container">
+<div class="lang-dropdown-menu" id="langMenu">
+<button class="lang-option" onclick="setLanguage('en')">English</button>
+<button class="lang-option" onclick="setLanguage('fr')">Français</button>
+<button class="lang-option" onclick="setLanguage('nl')">Nederlands</button>
+<button class="lang-option" onclick="setLanguage('de')">Deutsch</button>
+<button class="lang-option" onclick="setLanguage('it')">Italiano</button>
+<button class="lang-option" onclick="setLanguage('es')">Español</button>
+</div>
+<button class="lang-toggle-btn" onclick="toggleLangMenu()" aria-label="Change Language">
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+</button>
+</div>
+
+<script>
+lucide.createIcons();
+
+// Professional Native Translations Dictionary
+const translations = {
+en: {
+nav_competition: "Competition",
+nav_rules: "Rules",
+nav_prizes: "Prizes",
+nav_application: "Application",
+nav_jury: "Jury",
+nav_laureates: "Laureates",
+nav_masterclasses: "Masterclasses",
+nav_winter: "Winter Masterclass",
+nav_spring: "Spring Masterclass",
+nav_volodos: "Volodos Masterclass",
+nav_concerts_link: "Concerts",
+nav_about: "About",
+nav_contact: "Contact Us",
+nav_legacy: "Legacy",
+nav_partners: "Partners",
+nav_gallery: "Gallery",
+nav_media: "Media",
+nav_pictures: "Pictures",
+nav_home: "Home",
+booklet_tag: "14th Edition | 18–21 December 2026",
+booklet_title: "Official Competition Booklet",
+booklet_desc: "Explore the complete schedule, concert programmes, jury biographies, finalist profiles, and partners of the 2026 César Franck International Piano Competition directly below.",
+booklet_open_tab: "Open Fullscreen",
+booklet_download: "Download PDF",
+booklet_mobile_note: "Viewing on a mobile phone? Tap \"Open Fullscreen\" above for the smoothest page-by-page reading experience."
+},
+fr: {
+nav_competition: "Concours",
+nav_rules: "Règlement",
+nav_prizes: "Prix",
+nav_application: "Inscription",
+nav_jury: "Jury",
+nav_laureates: "Lauréats",
+nav_masterclasses: "Masterclasses",
+nav_winter: "Masterclass d'Hiver",
+nav_spring: "Masterclass de Printemps",
+nav_volodos: "Masterclass Volodos",
+nav_concerts_link: "Concerts",
+nav_about: "À propos",
+nav_contact: "Contactez-nous",
+nav_legacy: "Héritage",
+nav_partners: "Partenaires",
+nav_gallery: "Galerie",
+nav_media: "Médias",
+nav_pictures: "Photos",
+nav_home: "Accueil",
+booklet_tag: "14e Édition | 18–21 Décembre 2026",
+booklet_title: "Livret Officiel du Concours",
+booklet_desc: "Découvrez ci-dessous le programme complet, les horaires, les biographies du jury, les profils des finalistes et les partenaires du Concours International de Piano César Franck 2026.",
+booklet_open_tab: "Ouvrir en plein écran",
+booklet_download: "Télécharger le PDF",
+booklet_mobile_note: "Vous consultez sur téléphone mobile ? Appuyez sur « Ouvrir en plein écran » ci-dessus pour une lecture optimale page par page."
+},
+nl: {
+nav_competition: "Competitie",
+nav_rules: "Reglement",
+nav_prizes: "Prijzen",
+nav_application: "Inschrijving",
+nav_jury: "Jury",
+nav_laureates: "Laureaten",
+nav_masterclasses: "Masterclasses",
+nav_winter: "Winter Masterclass",
+nav_spring: "Lente Masterclass",
+nav_volodos: "Volodos Masterclass",
+nav_concerts_link: "Concerten",
+nav_about: "Over Ons",
+nav_contact: "Contact",
+nav_legacy: "Erfenis",
+nav_partners: "Partners",
+nav_gallery: "Gallerij",
+nav_media: "Media",
+nav_pictures: "Foto's",
+nav_home: "Thuis",
+booklet_tag: "14e Editie | 18–21 December 2026",
+booklet_title: "Officieel Programmaboekje",
+booklet_desc: "Bekijk hieronder het volledige tijdschema, de concertprogramma's, jurybiografieën, finalisten en partners van de César Franck Internationale Pianowedstrijd 2026.",
+booklet_open_tab: "Volledig scherm openen",
+booklet_download: "Download PDF",
+booklet_mobile_note: "Bekijkt u deze pagina op een smartphone? Tik hierboven op \"Volledig scherm openen\" voor de beste leeservaring."
+},
+de: {
+nav_competition: "Wettbewerb",
+nav_rules: "Regeln",
+nav_prizes: "Preise",
+nav_application: "Bewerbung",
+nav_jury: "Jury",
+nav_laureates: "Preisträger",
+nav_masterclasses: "Meisterkurse",
+nav_winter: "Winter-Meisterkurs",
+nav_spring: "Frühlings-Meisterkurs",
+nav_volodos: "Volodos Meisterkurs",
+nav_concerts_link: "Konzerte",
+nav_about: "Über Uns",
+nav_contact: "Kontakt",
+nav_legacy: "Vermächtnis",
+nav_partners: "Partner",
+nav_gallery: "Galerie",
+nav_media: "Medien",
+nav_pictures: "Bilder",
+nav_home: "Startseite",
+booklet_tag: "14. Ausgabe | 18.–21. Dezember 2026",
+booklet_title: "Offizielles Programmheft",
+booklet_desc: "Entdecken Sie unten den vollständigen Zeitplan, die Konzertprogramme, Jurybiografien, Finalistenprofile und Partner des César Franck Internationalen Klavierwettbewerbs 2026.",
+booklet_open_tab: "Vollbild öffnen",
+booklet_download: "PDF herunterladen",
+booklet_mobile_note: "Sie lesen auf einem Mobiltelefon? Tippen Sie oben auf „Vollbild öffnen“ für ein optimales Leseerlebnis."
+},
+it: {
+nav_competition: "Concorso",
+nav_rules: "Regolamento",
+nav_prizes: "Premi",
+nav_application: "Iscrizione",
+nav_jury: "Giuria",
+nav_laureates: "Vincitori",
+nav_masterclasses: "Masterclass",
+nav_winter: "Masterclass Invernale",
+nav_spring: "Masterclass Primaverile",
+nav_volodos: "Masterclass Volodos",
+nav_concerts_link: "Concerti",
+nav_about: "Chi Siamo",
+nav_contact: "Contatti",
+nav_legacy: "Eredità",
+nav_partners: "Partner",
+nav_gallery: "Galleria",
+nav_media: "Media",
+nav_pictures: "Foto",
+nav_home: "Home",
+booklet_tag: "14ª Edizione | 18–21 Dicembre 2026",
+booklet_title: "Libretto Ufficiale del Concorso",
+booklet_desc: "Consulta direttamente qui sotto il calendario completo, i programmi dei concerti, le biografie della giuria, i profili dei finalisti e i partner del Concorso Pianistico Internazionale César Franck 2026.",
+booklet_open_tab: "Apri a schermo intero",
+booklet_download: "Scarica PDF",
+booklet_mobile_note: "Stai visualizzando da cellulare? Tocca \"Apri a schermo intero\" qui sopra per una lettura ottimale pagina per pagina."
+},
+es: {
+nav_competition: "Concurso",
+nav_rules: "Reglas",
+nav_prizes: "Premios",
+nav_application: "Inscripción",
+nav_jury: "Jurado",
+nav_laureates: "Laureados",
+nav_masterclasses: "Clases Magistrales",
+nav_winter: "Clase Magistral de Invierno",
+nav_spring: "Clase Magistral de Primavera",
+nav_volodos: "Clase Magistral Volodos",
+nav_concerts_link: "Conciertos",
+nav_about: "Acerca de",
+nav_contact: "Contacto",
+nav_legacy: "Legado",
+nav_partners: "Socios",
+nav_gallery: "Galería",
+nav_media: "Medios",
+nav_pictures: "Imágenes",
+nav_home: "Inicio",
+booklet_tag: "14ª Edición | 18–21 de Diciembre de 2026",
+booklet_title: "Folleto Oficial del Concurso",
+booklet_desc: "Explora a continuación el calendario completo, los programas de conciertos, las biografías del jurado, los perfiles de los finalistas y los socios del Concurso Internacional de Piano César Franck 2026.",
+booklet_open_tab: "Abrir en pantalla completa",
+booklet_download: "Descargar PDF",
+booklet_mobile_note: "¿Lo ves desde un teléfono móvil? Pulsa «Abrir en pantalla completa» arriba para una mejor lectura página por página."
+}
+};
+
+function setLanguage(lang) {
+const elements = document.querySelectorAll('[data-i18n]');
+elements.forEach(el => {
+const key = el.getAttribute('data-i18n');
+if (translations[lang] && translations[lang][key]) {
+el.innerHTML = translations[lang][key];
+}
+});
+document.getElementById('langMenu').classList.remove('active');
+localStorage.setItem('cfipc_lang', lang);
+}
+
+function handleNavClick(event, btn) {
+const menu = btn.nextElementSibling;
+if (!menu || !menu.classList.contains('dropdown-menu')) return;
+const isTouch = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+if (isTouch) {
+const wasVisible = menu.classList.contains('is-visible');
+document.querySelectorAll('.dropdown-menu').forEach(m => m.classList.remove('is-visible'));
+if (!wasVisible) {
+event.preventDefault(); 
+menu.classList.add('is-visible');
+}
+}
+event.stopPropagation();
+}
+
+function toggleMobileMenu() {
+const overlay = document.getElementById('mobile-nav-overlay');
+if (overlay.classList.contains('open')) {
+overlay.classList.remove('open');
+setTimeout(() => { overlay.style.display = 'none'; }, 400);
+document.body.style.overflow = 'auto';
+} else {
+overlay.style.display = 'flex';
+setTimeout(() => { overlay.classList.add('open'); }, 10);
+document.body.style.overflow = 'hidden';
+}
+}
+
+function toggleLangMenu() {
+const menu = document.getElementById('langMenu');
+menu.classList.toggle('active');
+}
+
+window.onclick = (event) => {
+document.querySelectorAll('.dropdown-menu').forEach(m => m.classList.remove('is-visible'));
+if (!event.target.closest('.lang-widget-container')) {
+document.getElementById('langMenu').classList.remove('active');
+}
+};
+
+// Auto-load user preference if previously saved
+window.addEventListener('DOMContentLoaded', () => {
+const savedLang = localStorage.getItem('cfipc_lang');
+if (savedLang && translations[savedLang]) {
+setLanguage(savedLang);
+}
+});
+</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ad3becddcd7249d19a31f20ef5fccc08"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
