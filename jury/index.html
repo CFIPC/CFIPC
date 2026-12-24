@@ -136,7 +136,7 @@
 
         .jury-card {
             background: white;
-            border: 1px solid rgba(212, 163, 115, 0.1);
+            border: 1px solid rgba(212, 163, 115, 0.15);
             text-align: center;
             transition: all 0.3s ease;
             height: 100%;
@@ -152,15 +152,16 @@
             transform: translateY(-4px);
         }
         .jury-info {
-            padding: 1.8rem 1rem;
+            padding: 1.4rem 0.9rem;
             display: flex;
             flex-direction: column;
             justify-content: center;
+            align-items: center;
             flex-grow: 1;
         }
-        .jury-name { font-family: 'Outfit', sans-serif; font-size: 1.1rem; font-weight: 600; color: var(--forest); margin-bottom: 0.2rem; }
-        .jury-country { font-family: 'Outfit', sans-serif; font-size: 0.7rem; text-transform: uppercase; color: var(--copper); letter-spacing: 0.15em; font-weight: 700; }
-        .jury-role-label { font-family: 'Cormorant Garamond', serif; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.2em; color: #999; margin-bottom: 0.5rem; }
+        .jury-name { font-family: 'Outfit', sans-serif; font-size: 1.05rem; font-weight: 600; color: var(--forest); margin-bottom: 0.25rem; line-height: 1.25; }
+        .jury-country { font-family: 'Outfit', sans-serif; font-size: 0.68rem; text-transform: uppercase; color: var(--copper); letter-spacing: 0.15em; font-weight: 700; }
+        .jury-role-label { font-family: 'Cormorant Garamond', serif; text-transform: uppercase; font-size: 0.72rem; letter-spacing: 0.2em; color: var(--copper); font-weight: 600; margin-bottom: 0.35rem; }
 
         .jury-image {
             width: 100%;
@@ -400,7 +401,7 @@
 
     <main class="pt-28 md:pt-36">
         <section id="jury" class="py-16 md:py-24 px-4 md:px-8">
-            <div class="max-w-[1400px] mx-auto">
+            <div class="max-w-[1520px] mx-auto">
                 <div class="text-center mb-16">
                     <span class="text-copper uppercase tracking-[0.4em] text-xs font-bold block mb-3" data-i18n="jury_tag">The Artistic Panel</span>
                     <h2 class="text-5xl md:text-7xl serif italic text-forest" data-i18n="jury_title">Jury 2026</h2>
@@ -411,19 +412,19 @@
                         <h3 class="serif text-3xl md:text-4xl italic text-forest" data-i18n="finals_jury_heading">Finals Jury</h3>
                         <div class="h-[1px] flex-grow bg-forest/10"></div>
                     </div>
-                    
-                    <div class="flex justify-center mb-12">
-                        <a href="https://olgakern.com" target="_blank" class="jury-card w-full md:w-[380px] border-copper/30">
+
+                    <!-- 2 rows of 5 on lg+; adapts cleanly on smaller screens: 1 -> 2 -> 3 -> 5 -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5 lg:gap-6 items-stretch">
+                        <!-- Row 1 (Olga + 4 next jury members) -->
+                        <a href="https://olgakern.com" target="_blank" rel="noopener noreferrer" class="jury-card border-copper/40">
                             <img src="olga.png" class="jury-image" alt="Olga Kern">
                             <div class="jury-info">
                                 <p class="jury-role-label" data-i18n="jury_president">President</p>
-                                <h4 class="jury-name !text-2xl">Olga Kern</h4>
+                                <h4 class="jury-name">Olga Kern</h4>
                                 <span class="jury-country">Russia / USA</span>
                             </div>
                         </a>
-                    </div>
 
-                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
                         <div class="jury-card">
                             <img src="svetlana.png" class="jury-image" alt="Svetlana Eganian">
                             <div class="jury-info">
@@ -431,54 +432,70 @@
                                 <span class="jury-country">France / Armenia</span>
                             </div>
                         </div>
-                        <a href="http://witkowskipianoduo.com/Witkowski_Piano_Duo/Gisele.html" target="_blank" class="jury-card">
+
+                        <a href="http://witkowskipianoduo.com/Witkowski_Piano_Duo/Gisele.html" target="_blank" rel="noopener noreferrer" class="jury-card">
                             <img src="gisele.png" class="jury-image" alt="Gisele Nacif">
                             <div class="jury-info">
                                 <h4 class="jury-name">Gisele Nacif</h4>
                                 <span class="jury-country">USA</span>
                             </div>
                         </a>
-                        <a href="https://it.wikipedia.org/wiki/Vincenzo_Balzani_(pianista)" target="_blank" class="jury-card">
+
+                        <a href="https://it.wikipedia.org/wiki/Vincenzo_Balzani_(pianista)" target="_blank" rel="noopener noreferrer" class="jury-card">
                             <img src="vincenzo.png" class="jury-image" alt="Vincenzo Balzani">
                             <div class="jury-info">
                                 <h4 class="jury-name">Vincenzo Balzani</h4>
                                 <span class="jury-country">Italy</span>
                             </div>
                         </a>
-                        <a href="https://en.wikipedia.org/wiki/Andreas_Frölich" target="_blank" class="jury-card">
+
+                        <a href="https://en.wikipedia.org/wiki/Andreas_Frölich" target="_blank" rel="noopener noreferrer" class="jury-card">
                             <img src="andreas.png" class="jury-image" alt="Andreas Frölich">
                             <div class="jury-info">
                                 <h4 class="jury-name">Andreas Frölich</h4>
                                 <span class="jury-country">Germany</span>
                             </div>
                         </a>
-                        <a href="https://leonelmorales.com/en/home-en/" target="_blank" class="jury-card">
+
+                        <!-- Row 2 (5 jury members) -->
+                        <a href="https://leonelmorales.com/en/home-en/" target="_blank" rel="noopener noreferrer" class="jury-card">
                             <img src="leonel.png" class="jury-image" alt="Leonel Morales">
                             <div class="jury-info">
                                 <h4 class="jury-name">Leonel Morales</h4>
                                 <span class="jury-country">Spain</span>
                             </div>
                         </a>
-                        <a href="http://witkowskipianoduo.com/Witkowski_Piano_Duo/Fabio.html" target="_blank" class="jury-card">
+
+                        <a href="http://witkowskipianoduo.com/Witkowski_Piano_Duo/Fabio.html" target="_blank" rel="noopener noreferrer" class="jury-card">
                             <img src="fabio.png" class="jury-image" alt="Fabio Witkowski">
                             <div class="jury-info">
                                 <h4 class="jury-name">Fabio Witkowski</h4>
                                 <span class="jury-country">USA</span>
                             </div>
                         </a>
-                        <a href="https://www.msmnyc.edu/faculty/alexandre-moutouzkine/" target="_blank" class="jury-card">
-                            <img src="alexandre.png" class="jury-image" alt="Alexandre Moutouzkine">
+
+                        <a href="https://www.valereburnon.be/" target="_blank" rel="noopener noreferrer" class="jury-card">
+                            <img src="valere.png" class="jury-image" alt="Valère Burnon">
                             <div class="jury-info">
-                                <h4 class="jury-name">Alexandre Moutouzkine</h4>
-                                <span class="jury-country">Russia / USA</span>
+                                <h4 class="jury-name">Valère Burnon</h4>
+                                <span class="jury-country">Belgium</span>
                             </div>
                         </a>
-                        <a href="https://www.philipperaskin.com" target="_blank" class="jury-card border-copper/30">
+
+                        <a href="https://zvirblyte.lt/lt/pradinis/" target="_blank" rel="noopener noreferrer" class="jury-card">
+                            <img src="aleksandra.png" class="jury-image" alt="Aleksandra Žvirblytė">
+                            <div class="jury-info">
+                                <h4 class="jury-name">Aleksandra Žvirblytė</h4>
+                                <span class="jury-country">Lithuania</span>
+                            </div>
+                        </a>
+
+                        <a href="https://www.philipperaskin.com" target="_blank" rel="noopener noreferrer" class="jury-card border-copper/40">
                             <img src="philippe.png" class="jury-image" alt="Philippe Raskin">
                             <div class="jury-info">
+                                <p class="jury-role-label" data-i18n="artistic_director">Artistic Director</p>
                                 <h4 class="jury-name">Philippe Raskin</h4>
                                 <span class="jury-country">Belgium</span>
-                                <p class="serif italic text-sage text-xs mt-1" data-i18n="artistic_director">Artistic Director</p>
                             </div>
                         </a>
                     </div>
