@@ -37,7 +37,8 @@
 
         h1, h2, h3, .serif { font-family: 'Cormorant Garamond', serif; }
         
-        .nav-link {
+        .nav-link,
+        .nav-link:visited {
             letter-spacing: 0.12em;
             font-size: 0.9rem;
             font-weight: 700;
@@ -63,7 +64,7 @@
             transform: translateX(-50%);
             background: var(--parchment);
             border: 1px solid rgba(27, 42, 39, 0.1);
-            min-width: 240px;
+            min-width: 220px;
             display: none;
             box-shadow: 0 15px 30px rgba(0,0,0,0.15);
             z-index: 1000;
@@ -81,7 +82,8 @@
             to { opacity: 1; transform: translate(-50%, 0); } 
         }
 
-        .dropdown-item {
+        .dropdown-item,
+        .dropdown-item:visited {
             display: block;
             padding: 0.8rem 1.5rem;
             font-size: 0.85rem;
@@ -114,9 +116,12 @@
         }
         #mobile-nav-overlay.open { display: flex; animation: overlayIn 0.4s ease forwards; }
 
+        @keyframes overlayIn { from { opacity: 0; } to { opacity: 1; } }
+
         .mobile-group { margin-bottom: 2.5rem; }
         .mobile-label { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-style: italic; color: var(--copper); margin-bottom: 0.5rem; display: block; border-bottom: 1px solid rgba(212, 163, 115, 0.2); }
-        .mobile-link { display: block; padding: 0.75rem 0; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.15em; opacity: 0.8; width: 100%; text-align: left; background: none; border: none; color: inherit; text-decoration: none; }
+        .mobile-link,
+        .mobile-link:visited { display: block; padding: 0.75rem 0; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.15em; opacity: 0.8; width: 100%; text-align: left; background: none; border: none; color: inherit; text-decoration: none; }
 
         .brand-logo {
             text-align: center;
@@ -179,6 +184,7 @@
 </head>
 <body>
 
+    <!-- Mobile Navigation Overlay -->
     <div id="mobile-nav-overlay">
         <div class="flex justify-between items-center mb-12">
             <span class="serif italic text-2xl text-parchment">Menu</span>
@@ -187,39 +193,82 @@
 
         <div class="mobile-group">
             <span class="mobile-label">Competition</span>
-            <a href="/" class="mobile-link">Rules & Details</a>
-            <a href="/" class="mobile-link">Application</a>
+            <a href="/rules/" class="mobile-link">Rules</a>
+            <a href="/prizes/" class="mobile-link">Prizes</a>
+            <a href="/application/" class="mobile-link">Application</a>
+            <a href="/jury/" class="mobile-link">Jury</a>
+            <a href="/laureates/" class="mobile-link">Laureates</a>
+        </div>
+
+        <div class="mobile-group">
+            <span class="mobile-label">Masterclasses</span>
+            <a href="/winter-masterclass/" class="mobile-link">Winter Masterclass</a>
+            <a href="/autumn-masterclass/" class="mobile-link">Autumn Masterclass</a>
+            <a href="https://www.masterclass-volodos.com/" class="mobile-link" target="_blank" rel="noopener">Volodos Masterclass</a>
+        </div>
+
+        <div class="mobile-group">
+            <span class="mobile-label">Concerts</span>
+            <a href="/concerts/" class="mobile-link">Concerts</a>
+        </div>
+
+        <div class="mobile-group">
+            <span class="mobile-label">Gallery</span>
+            <a href="/media/" class="mobile-link">Media</a>
+            <a href="/gallery/" class="mobile-link">Pictures</a>
         </div>
 
         <div class="mobile-group">
             <span class="mobile-label">About</span>
-            <a href="/partnership-2027/" class="mobile-link text-copper">2027 Partnership</a>
-            <a href="/" class="mobile-link">Contact Us</a>
+            <a href="/contact/" class="mobile-link">Contact Us</a>
+            <a href="/about/" class="mobile-link">Legacy</a>
+            <a href="/partnership/" class="mobile-link">Partners</a>
         </div>
 
         <a href="/" class="mt-8 text-copper text-sm uppercase tracking-[0.3em] font-bold">Home</a>
     </div>
 
-    <!-- MAIN NAVIGATION -->
+    <!-- Main Navigation Header -->
     <nav class="fixed w-full z-50 bg-[#F2F0E9]/95 backdrop-blur-md border-b border-forest/5">
         <div class="max-w-[1600px] mx-auto px-4 md:px-8">
             <div class="flex justify-between items-center h-32 md:h-48">
+                <!-- Left Navigation -->
                 <div class="flex-1 flex justify-start items-center">
                     <button class="md:hidden flex flex-col items-center justify-center space-y-1 p-2" onclick="toggleMobileMenu()" aria-label="Open menu">
                         <div class="w-6 h-[1.5px] bg-black"></div>
                         <div class="w-6 h-[1.5px] bg-black"></div>
+                        <div class="w-6 h-[1.5px] bg-black"></div>
                     </button>
 
-                    <div class="hidden md:flex items-center space-x-10 lg:space-x-12">
+                    <div class="hidden md:flex items-center space-x-8 lg:space-x-10">
                         <div class="dropdown-container">
-                            <a href="/" class="nav-link">
-                                <span>Competition</span>
+                            <a href="/" class="nav-link" onclick="handleNavClick(event, this)">
+                                Competition
                                 <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
                             </a>
+                            <div class="dropdown-menu">
+                                <a href="/rules/" class="dropdown-item">Rules</a>
+                                <a href="/prizes/" class="dropdown-item">Prizes</a>
+                                <a href="/application/" class="dropdown-item">Application</a>
+                                <a href="/jury/" class="dropdown-item">Jury</a>
+                                <a href="/laureates/" class="dropdown-item">Laureates</a>
+                            </div>
+                        </div>
+                        <div class="dropdown-container">
+                            <a href="/winter-masterclass/" class="nav-link" onclick="handleNavClick(event, this)">
+                                Masterclasses
+                                <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+                            </a>
+                            <div class="dropdown-menu">
+                                <a href="/winter-masterclass/" class="dropdown-item">Winter Masterclass</a>
+                                <a href="/autumn-masterclass/" class="dropdown-item">Autumn Masterclass</a>
+                                <a href="https://www.masterclass-volodos.com/" class="dropdown-item" target="_blank" rel="noopener">Volodos Masterclass</a>
+                            </div>
                         </div>
                     </div>
                 </div>
 
+                <!-- Middle Logo -->
                 <a href="/" class="brand-logo px-2">
                     <img src="/Logo26.png" alt="César Franck International Piano Competition Logo" class="logo-image" onerror="this.style.display='none'; document.getElementById('fallback-logo').style.display='block';">
                     <div id="fallback-logo" class="hidden text-center">
@@ -227,16 +276,31 @@
                     </div>
                 </a>
 
+                <!-- Right Navigation -->
                 <div class="flex-1 flex justify-end items-center">
-                    <div class="hidden md:flex items-center space-x-10 lg:space-x-12">
+                    <div class="hidden md:flex items-center space-x-8 lg:space-x-10">
+                        <a href="/concerts/" class="nav-link">Concerts</a>
+
                         <div class="dropdown-container">
-                            <a href="#" class="nav-link" onclick="handleNavClick(event, this)">
-                                <span>About</span>
+                            <a href="/gallery/" class="nav-link" onclick="handleNavClick(event, this)">
+                                Gallery
                                 <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
                             </a>
                             <div class="dropdown-menu">
-                                <a href="/partnership-2027/" class="dropdown-item font-semibold text-copper">2027 Partnership</a>
-                                <a href="/" class="dropdown-item">Contact Us</a>
+                                <a href="/media/" class="dropdown-item">Media</a>
+                                <a href="/gallery/" class="dropdown-item">Pictures</a>
+                            </div>
+                        </div>
+
+                        <div class="dropdown-container">
+                            <a href="/about/" class="nav-link" onclick="handleNavClick(event, this)">
+                                About
+                                <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+                            </a>
+                            <div class="dropdown-menu">
+                                <a href="/contact/" class="dropdown-item">Contact Us</a>
+                                <a href="/about/" class="dropdown-item">Legacy</a>
+                                <a href="/partnership/" class="dropdown-item">Partners</a>
                             </div>
                         </div>
                     </div>
