@@ -141,41 +141,57 @@
             border-radius: 2px;
             display: flex;
             flex-direction: column;
-            transition: all 0.3s ease;
+            transition: all 0.35s ease;
             text-decoration: none;
+            background-color: var(--forest);
+            border: 1px solid rgba(27, 42, 39, 0.12);
         }
         .prof-card-container:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            transform: translateY(-6px);
+            box-shadow: 0 20px 45px rgba(27, 42, 39, 0.18);
+            border-color: var(--copper);
         }
         .prof-image {
             width: 100%;
-            aspect-ratio: 1/1;
+            aspect-ratio: 4/5;
             object-fit: cover;
             background-color: var(--dusty-white);
         }
         .prof-info {
             background-color: var(--forest);
-            padding: 2rem;
+            padding: 1.75rem 1.5rem;
             text-align: center;
             color: var(--copper);
+            border-top: 2px solid var(--copper);
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
         }
 
-        .tba-card {
+        .tba-editorial-card {
             border-radius: 2px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            background: linear-gradient(155deg, #1B2A27 0%, #263B36 55%, #162220 100%);
-            border: 1px solid rgba(212, 163, 115, 0.45);
-            box-shadow: 0 18px 45px rgba(27, 42, 39, 0.14);
+            background:
+                radial-gradient(circle at top right, rgba(212, 163, 115, 0.22), transparent 55%),
+                linear-gradient(170deg, #162220 0%, #1B2A27 65%, #233632 100%);
+            border: 2px solid var(--copper);
+            box-shadow: 0 22px 50px rgba(27, 42, 39, 0.22);
             transition: all 0.35s ease;
             overflow: hidden;
+            min-height: 100%;
         }
-        .tba-card:hover {
-            transform: translateY(-5px);
-            border-color: var(--copper);
-            box-shadow: 0 22px 50px rgba(27, 42, 39, 0.24);
+        .tba-editorial-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 26px 58px rgba(27, 42, 39, 0.3);
+        }
+
+        .section-kicker {
+            color: #9A6B3E;
+            font-weight: 700;
+            letter-spacing: 0.16em;
         }
 
         .shadow-box-beige {
@@ -379,17 +395,17 @@
                     <h3 class="serif text-4xl italic text-forest mb-12 border-b border-forest/10 pb-4">Festival Calendar</h3>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-forest">
                         <div>
-                            <h5 class="text-copper font-bold uppercase tracking-widest text-xs mb-3">Masterclasses</h5>
+                            <h5 class="section-kicker uppercase text-xs mb-3">Masterclasses</h5>
                             <p class="font-medium text-lg mb-1 italic">October 8-17, 2027</p>
                             <p class="text-sm opacity-70">Location : Lijsterbessenbomenlaan 3, 1950 Kraainem</p>
                         </div>
                         <div>
-                            <h5 class="text-copper font-bold uppercase tracking-widest text-xs mb-3">Solo Recital</h5>
+                            <h5 class="section-kicker uppercase text-xs mb-3">Solo Recital</h5>
                             <p class="font-medium text-lg mb-1 italic">Date to be confirmed soon!</p>
                             <p class="text-sm opacity-70">Location : Antwerp</p>
                         </div>
                         <div>
-                            <h5 class="text-copper font-bold uppercase tracking-widest text-xs mb-3">Concerts with Orchestra</h5>
+                            <h5 class="section-kicker uppercase text-xs mb-3">Concerts with Orchestra</h5>
                             <p class="font-medium text-lg mb-1 italic">Provisory dates: 9, 10, 14 & 16 October</p>
                             <p class="text-sm opacity-70 leading-relaxed">Location : GC De Lijsterbes Kraainem ( Lijsterbessenbomenlaan 6, 1950 Kraainem, Belgium )</p>
                         </div>
@@ -397,44 +413,44 @@
                 </div>
 
                 <div class="mb-32">
-                    <h3 class="serif text-4xl italic text-forest mb-12 border-b border-forest/5 pb-4 text-center">Available Professors</h3>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                        <a href="https://www.philipperaskin.com" target="_blank" class="prof-card-container">
+                    <h3 class="serif text-4xl italic text-forest mb-12 border-b border-forest/10 pb-4 text-center">Available Professors</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-12 gap-8 items-stretch">
+                        <a href="https://www.philipperaskin.com" target="_blank" class="prof-card-container xl:col-span-3">
                             <img src="philippe.png" class="prof-image" alt="Philippe Raskin">
                             <div class="prof-info">
                                 <h4 class="text-2xl font-bold mb-1">Philippe Raskin</h4>
-                                <p class="serif italic text-lg opacity-70">Masterclass & Artistic Direction</p>
+                                <p class="serif italic text-lg opacity-85">Masterclass & Artistic Direction</p>
                             </div>
                         </a>
-                        <div class="prof-card-container">
+                        <div class="prof-card-container xl:col-span-3">
                             <img src="jean-claude.png" class="prof-image" alt="Jean-Claude Vanden Eynden">
                             <div class="prof-info">
                                 <h4 class="text-2xl font-bold mb-1">Jean-Claude Vanden Eynden</h4>
-                                <p class="serif italic text-lg opacity-70">Masterclass Professor</p>
+                                <p class="serif italic text-lg opacity-85">Masterclass Professor</p>
                             </div>
                         </div>
-                        <a href="http://www.santaceciliapianocompetition.com/alvaro-teixeira-lopes.html" target="_blank" class="prof-card-container">
+                        <a href="http://www.santaceciliapianocompetition.com/alvaro-teixeira-lopes.html" target="_blank" class="prof-card-container xl:col-span-3">
                             <img src="alvaro.png" class="prof-image" alt="Álvaro Teixeira Lopes">
                             <div class="prof-info">
                                 <h4 class="text-2xl font-bold mb-1">Álvaro Teixeira Lopes</h4>
-                                <p class="serif italic text-lg opacity-70">Masterclass Professor</p>
+                                <p class="serif italic text-lg opacity-85">Masterclass Professor</p>
                             </div>
                         </a>
-                        <div class="tba-card text-center">
-                            <div class="aspect-square w-full flex flex-col items-center justify-center p-8 relative">
-                                <div class="w-16 h-16 rounded-full border border-copper/50 flex items-center justify-center mb-6 text-copper bg-white/5">
-                                    <i data-lucide="sparkles" class="w-7 h-7"></i>
+                        <div class="tba-editorial-card xl:col-span-3 text-center">
+                            <div class="flex-1 flex flex-col items-center justify-center px-7 py-10">
+                                <div class="w-20 h-20 rounded-full border-2 border-copper flex items-center justify-center mb-6 bg-copper/15 text-copper">
+                                    <i data-lucide="sparkles" class="w-9 h-9"></i>
                                 </div>
-                                <span class="text-[10px] uppercase tracking-[0.4em] text-copper font-bold mb-3">Announcement Pending</span>
-                                <h4 class="serif italic text-4xl text-white mb-3">To Be Announced</h4>
-                                <div class="w-12 h-[1px] bg-copper/50 my-3"></div>
-                                <p class="text-xs uppercase tracking-[0.22em] text-parchment/80 leading-relaxed max-w-[220px]">
-                                    Guest Faculty Reveal Coming Soon
+                                <span class="text-xs uppercase tracking-[0.32em] text-copper font-bold mb-3">Special Guest</span>
+                                <h4 class="serif italic text-4xl md:text-5xl text-white leading-tight mb-4">To Be Announced</h4>
+                                <div class="w-20 h-[2px] bg-copper my-4"></div>
+                                <p class="text-xs md:text-sm uppercase tracking-[0.2em] text-white font-semibold leading-relaxed">
+                                    GUEST FACULTY REVEAL COMING SOON
                                 </p>
                             </div>
-                            <div class="bg-[#121D1B] p-6 text-center text-copper border-t border-copper/25">
-                                <h4 class="text-xl font-bold mb-1">Mystery Guest</h4>
-                                <p class="serif italic text-lg opacity-90">Masterclass Professor & Conductor</p>
+                            <div class="bg-[#F2F0E9] px-6 py-6 text-center border-t-2 border-copper">
+                                <h4 class="text-xl font-bold text-forest mb-1">Mystery Guest</h4>
+                                <p class="serif italic text-lg text-[#8C5E32] font-semibold">Masterclass Professor &amp; Conductor</p>
                             </div>
                         </div>
                     </div>
@@ -445,7 +461,7 @@
                         <h3 class="serif text-3xl italic text-forest mb-8">General Information</h3>
                         <div class="space-y-8 text-sm leading-relaxed text-forest font-light">
                             <div>
-                                <h5 class="text-copper font-bold uppercase tracking-widest text-[10px] mb-4">Masterclasses Format</h5>
+                                <h5 class="section-kicker uppercase text-[10px] mb-4">Masterclasses Format</h5>
                                 <p class="mb-4">Each participant will receive 6 masterclasses as follows :</p>
                                 <ul class="space-y-2">
                                     <li class="flex gap-3"><div class="list-dot"></div> 5 lessons of 45 minutes with Prof. Raskin, Prof. Teixeira Lopes & Prof. Vanden Eynden</li>
@@ -454,7 +470,7 @@
                                 <p class="mt-4 text-xs opacity-60">Participants receive the schedule prior to arrival.</p>
                             </div>
                             <div>
-                                <h5 class="text-copper font-bold uppercase tracking-widest text-[10px] mb-4">Performance Guidelines</h5>
+                                <h5 class="section-kicker uppercase text-[10px] mb-4">Performance Guidelines</h5>
                                 <p><strong>Solo Concert :</strong> Max 10 mins performance.</p>
                                 <p class="mt-2"><strong>Orchestra Concert :</strong> One movement of a concerto.</p>
                             </div>
@@ -479,7 +495,7 @@
 
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-32">
                     <div class="shadow-box-beige text-forest">
-                        <h4 class="text-copper font-bold uppercase tracking-widest text-xs mb-6">Orchestra Project</h4>
+                        <h4 class="section-kicker uppercase text-xs mb-6">Orchestra Project</h4>
                         <ul class="space-y-4 text-sm font-light">
                             <li class="flex gap-3">5 lessons + 1 meeting with the Conductor</li>
                             <li class="flex gap-3">Solo concert participation</li>
@@ -489,7 +505,7 @@
                         </ul>
                     </div>
                     <div class="shadow-box-beige text-forest">
-                        <h4 class="text-copper font-bold uppercase tracking-widest text-xs mb-6">Solo Project</h4>
+                        <h4 class="section-kicker uppercase text-xs mb-6">Solo Project</h4>
                         <ul class="space-y-4 text-sm font-light">
                             <li class="flex gap-3">6 lessons of 45 minutes</li>
                             <li class="flex gap-3">Solo concert participation - Max 15 mins</li>
@@ -537,12 +553,12 @@
 
                 <div class="mb-32">
                     <div class="max-w-4xl mx-auto text-center mb-12">
-                        <p class="text-sm uppercase font-bold tracking-widest text-copper mb-4">Registration</p>
-                        <p class="text-stone-500 font-light leading-relaxed">
+                        <p class="text-sm uppercase section-kicker mb-4">Registration</p>
+                        <p class="text-stone-600 font-light leading-relaxed">
                             Fee must be sent via BANK TRANSFER by September 1st 2027. 
                             Practice rooms and accommodation options will be provided after registration.
                         </p>
-                        <p class="mt-6 text-xs italic text-stone-400">Please refresh this page to see the form or <a href="https://forms.fillout.com/t/cNp6DXyn9Nus" target="_blank" class="underline hover:text-copper">register via this link</a> .</p>
+                        <p class="mt-6 text-xs italic text-stone-500">Please refresh this page to see the form or <a href="https://forms.fillout.com/t/cNp6DXyn9Nus" target="_blank" class="underline hover:text-forest">register via this link</a> .</p>
                     </div>
                     <div class="bg-white p-4 md:p-8 rounded-sm shadow-xl border border-forest/5">
                         <div style="width:100%; height:600px;" data-fillout-id="cNp6DXyn9Nus" data-fillout-embed-type="standard" data-fillout-inherit-parameters data-fillout-dynamic-resize></div>
@@ -552,16 +568,16 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
                     <div class="text-center">
-                        <h5 class="font-bold text-xs uppercase tracking-widest text-copper mb-3">Practice Rooms</h5>
-                        <p class="text-sm text-stone-500 font-light">Available close to venues. Extra practice time bookings follow registration.</p>
+                        <h5 class="section-kicker text-xs uppercase mb-3">Practice Rooms</h5>
+                        <p class="text-sm text-stone-600 font-light">Available close to venues. Extra practice time bookings follow registration.</p>
                     </div>
                     <div class="text-center">
-                        <h5 class="font-bold text-xs uppercase tracking-widest text-copper mb-3">Concert Tickets</h5>
-                        <p class="text-sm text-stone-500 font-light">One free ticket per participant. Limited seating, purchase extras via office.</p>
+                        <h5 class="section-kicker text-xs uppercase mb-3">Concert Tickets</h5>
+                        <p class="text-sm text-stone-600 font-light">One free ticket per participant. Limited seating, purchase extras via office.</p>
                     </div>
                     <div class="text-center">
-                        <h5 class="font-bold text-xs uppercase tracking-widest text-copper mb-3">Accommodation</h5>
-                        <p class="text-sm text-stone-500 font-light">Office provides local options close to venues after application.</p>
+                        <h5 class="section-kicker text-xs uppercase mb-3">Accommodation</h5>
+                        <p class="text-sm text-stone-600 font-light">Office provides local options close to venues after application.</p>
                     </div>
                 </div>
 
