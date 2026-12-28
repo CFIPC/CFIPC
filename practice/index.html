@@ -45,7 +45,8 @@ overflow-x: hidden;
 
 h1, h2, h3, .serif { font-family: 'Cormorant Garamond', serif; }
 
-.nav-link {
+.nav-link,
+.nav-link:visited {
 letter-spacing: 0.12em;
 font-size: 0.9rem;
 font-weight: 700;
@@ -89,7 +90,8 @@ from { opacity: 0; transform: translate(-50%, 10px); }
 to { opacity: 1; transform: translate(-50%, 0); } 
 }
 
-.dropdown-item {
+.dropdown-item,
+.dropdown-item:visited {
 display: block;
 padding: 0.8rem 1.5rem;
 font-size: 0.85rem;
@@ -126,7 +128,8 @@ color: var(--parchment);
 
 .mobile-group { margin-bottom: 2.5rem; }
 .mobile-label { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-style: italic; color: var(--copper); margin-bottom: 0.5rem; display: block; border-bottom: 1px solid rgba(212, 163, 115, 0.2); }
-.mobile-link { display: block; padding: 0.75rem 0; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.15em; opacity: 0.8; width: 100%; text-align: left; background: none; border: none; color: inherit; text-decoration: none; }
+.mobile-link,
+.mobile-link:visited { display: block; padding: 0.75rem 0; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.15em; opacity: 0.8; width: 100%; text-align: left; background: none; border: none; color: inherit; text-decoration: none; }
 
 .brand-logo {
 text-align: center;
@@ -276,29 +279,29 @@ color: var(--copper);
 <div class="mobile-group">
 <span class="mobile-label" data-i18n="nav_masterclasses">Masterclasses</span>
 <a href="/winter-masterclass/" class="mobile-link" data-i18n="nav_winter">Winter Masterclass</a>
-<a href="/spring-masterclass/" class="mobile-link" data-i18n="nav_spring">Spring Masterclass</a>
-<a href="https://www.masterclass-volodos.com/" class="mobile-link" target="_blank" data-i18n="nav_volodos">Volodos Masterclass</a>
+<a href="/autumn-masterclass/" class="mobile-link" data-i18n="nav_autumn">Autumn Masterclass</a>
+<a href="https://www.masterclass-volodos.com/" class="mobile-link" target="_blank" rel="noopener" data-i18n="nav_volodos">Volodos Masterclass</a>
 </div>
 
 <div class="mobile-group">
-<span class="mobile-label" data-i18n="nav_concerts_label">Concerts</span>
+<span class="mobile-label" data-i18n="nav_concerts_link">Concerts</span>
 <a href="/concerts/" class="mobile-link" data-i18n="nav_concerts_link">Concerts</a>
 </div>
 
 <div class="mobile-group">
-<span class="mobile-label" data-i18n="nav_gallery_label">Gallery</span>
+<span class="mobile-label" data-i18n="nav_gallery">Gallery</span>
 <a href="/media/" class="mobile-link" data-i18n="nav_media">Media</a>
 <a href="/gallery/" class="mobile-link" data-i18n="nav_pictures">Pictures</a>
 </div>
 
 <div class="mobile-group">
-<span class="mobile-label" data-i18n="nav_about_label">About</span>
+<span class="mobile-label" data-i18n="nav_about">About</span>
 <a href="/contact/" class="mobile-link" data-i18n="nav_contact">Contact Us</a>
 <a href="/about/" class="mobile-link" data-i18n="nav_legacy">Legacy</a>
 <a href="/partnership/" class="mobile-link" data-i18n="nav_partners">Partners</a>
 </div>
 
-<a href="/" class="mt-8 text-copper text-sm uppercase tracking-[0.3em] font-bold text-decoration-none" data-i18n="nav_home">Home</a>
+<a href="/" class="mt-8 text-copper text-sm uppercase tracking-[0.3em] font-bold" data-i18n="nav_home">Home</a>
 </div>
 
 <!-- Main Navigation Header -->
@@ -334,8 +337,8 @@ color: var(--copper);
 </a>
 <div class="dropdown-menu">
 <a href="/winter-masterclass/" class="dropdown-item" data-i18n="nav_winter">Winter Masterclass</a>
-<a href="/spring-masterclass/" class="dropdown-item" data-i18n="nav_spring">Spring Masterclass</a>
-<a href="https://www.masterclass-volodos.com/" class="dropdown-item" target="_blank" data-i18n="nav_volodos">Volodos Masterclass</a>
+<a href="/autumn-masterclass/" class="dropdown-item" data-i18n="nav_autumn">Autumn Masterclass</a>
+<a href="https://www.masterclass-volodos.com/" class="dropdown-item" target="_blank" rel="noopener" data-i18n="nav_volodos">Volodos Masterclass</a>
 </div>
 </div>
 </div>
@@ -573,7 +576,7 @@ nav_jury: "Jury",
 nav_laureates: "Laureates",
 nav_masterclasses: "Masterclasses",
 nav_winter: "Winter Masterclass",
-nav_spring: "Spring Masterclass",
+nav_autumn: "Autumn Masterclass",
 nav_volodos: "Volodos Masterclass",
 nav_concerts_link: "Concerts",
 nav_about: "About",
@@ -598,7 +601,7 @@ nav_jury: "Jury",
 nav_laureates: "Lauréats",
 nav_masterclasses: "Masterclasses",
 nav_winter: "Masterclass d'Hiver",
-nav_spring: "Masterclass de Printemps",
+nav_autumn: "Masterclass d'Automne",
 nav_volodos: "Masterclass Volodos",
 nav_concerts_link: "Concerts",
 nav_about: "À propos",
@@ -623,7 +626,7 @@ nav_jury: "Jury",
 nav_laureates: "Laureaten",
 nav_masterclasses: "Masterclasses",
 nav_winter: "Winter Masterclass",
-nav_spring: "Lente Masterclass",
+nav_autumn: "Herfst Masterclass",
 nav_volodos: "Volodos Masterclass",
 nav_concerts_link: "Concerten",
 nav_about: "Over Ons",
@@ -648,7 +651,7 @@ nav_jury: "Jury",
 nav_laureates: "Preisträger",
 nav_masterclasses: "Meisterkurse",
 nav_winter: "Winter-Meisterkurs",
-nav_spring: "Frühlings-Meisterkurs",
+nav_autumn: "Herbst-Meisterkurs",
 nav_volodos: "Volodos Meisterkurs",
 nav_concerts_link: "Konzerte",
 nav_about: "Über Uns",
@@ -673,7 +676,7 @@ nav_jury: "Giuria",
 nav_laureates: "Vincitori",
 nav_masterclasses: "Masterclass",
 nav_winter: "Masterclass Invernale",
-nav_spring: "Masterclass Primaverile",
+nav_autumn: "Masterclass Autunnale",
 nav_volodos: "Masterclass Volodos",
 nav_concerts_link: "Concerti",
 nav_about: "Chi Siamo",
@@ -698,7 +701,7 @@ nav_jury: "Jurado",
 nav_laureates: "Laureados",
 nav_masterclasses: "Clases Magistrales",
 nav_winter: "Clase Magistral de Invierno",
-nav_spring: "Clase Magistral de Primavera",
+nav_autumn: "Clase Magistral de Otoño",
 nav_volodos: "Clase Magistral Volodos",
 nav_concerts_link: "Conciertos",
 nav_about: "Acerca de",
