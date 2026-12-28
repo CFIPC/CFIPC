@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/favicon.png">
     <title>Laureates Archive | César Franck International Piano Competition</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -35,7 +36,8 @@
 
         .text-copper { color: var(--copper) !important; }
 
-        .nav-link {
+        .nav-link,
+        .nav-link:visited {
             letter-spacing: 0.12em;
             font-size: 0.9rem;
             font-weight: 700;
@@ -47,6 +49,8 @@
             display: flex;
             align-items: center;
             white-space: nowrap;
+            background: none;
+            border: none;
             text-decoration: none;
         }
         .nav-link:hover { color: var(--copper); }
@@ -77,7 +81,8 @@
             to { opacity: 1; transform: translate(-50%, 0); } 
         }
 
-        .dropdown-item {
+        .dropdown-item,
+        .dropdown-item:visited {
             display: block;
             padding: 0.8rem 1.5rem;
             font-size: 0.85rem;
@@ -88,6 +93,9 @@
             text-align: center;
             text-decoration: none;
             width: 100%;
+            background: none;
+            border: none;
+            cursor: pointer;
         }
         .dropdown-item:hover { 
             background: var(--forest); 
@@ -111,7 +119,8 @@
 
         .mobile-group { margin-bottom: 2.5rem; }
         .mobile-label { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-style: italic; color: var(--copper); margin-bottom: 0.5rem; display: block; border-bottom: 1px solid rgba(212, 163, 115, 0.2); }
-        .mobile-link { display: block; padding: 0.75rem 0; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.15em; opacity: 0.8; width: 100%; text-align: left; background: none; border: none; color: inherit; text-decoration: none; }
+        .mobile-link,
+        .mobile-link:visited { display: block; padding: 0.75rem 0; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.15em; opacity: 0.8; width: 100%; text-align: left; background: none; border: none; color: inherit; text-decoration: none; }
 
         .brand-logo {
             text-align: center;
@@ -119,6 +128,8 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
+            background: none;
+            border: none;
             text-decoration: none;
         }
         
@@ -263,43 +274,44 @@
     <div id="mobile-nav-overlay">
         <div class="flex justify-between items-center mb-12">
             <span class="serif italic text-2xl text-parchment">Menu</span>
-            <button onclick="toggleMobileMenu()" class="text-copper text-4xl leading-none">&times;</button>
+            <button onclick="toggleMobileMenu()" class="text-copper text-4xl leading-none" aria-label="Close menu">&times;</button>
         </div>
 
         <div class="mobile-group">
             <span class="mobile-label" data-i18n="nav_competition">Competition</span>
-            <a href="https://cfipc.com/rules/" class="mobile-link" data-i18n="nav_rules">Rules</a>
-            <a href="https://cfipc.com/prizes/" class="mobile-link" data-i18n="nav_prizes">Prizes</a>
-            <a href="https://cfipc.com/application/" class="mobile-link" data-i18n="nav_application">Application</a>
-            <a href="https://cfipc.com/jury/" class="mobile-link" data-i18n="nav_jury">Jury</a>
-            <a href="https://cfipc.com/laureates/" class="mobile-link" data-i18n="nav_laureates">Laureates</a>
+            <a href="/rules/" class="mobile-link" data-i18n="nav_rules">Rules</a>
+            <a href="/prizes/" class="mobile-link" data-i18n="nav_prizes">Prizes</a>
+            <a href="/application/" class="mobile-link" data-i18n="nav_application">Application</a>
+            <a href="/jury/" class="mobile-link" data-i18n="nav_jury">Jury</a>
+            <a href="/laureates/" class="mobile-link" data-i18n="nav_laureates">Laureates</a>
         </div>
 
         <div class="mobile-group">
             <span class="mobile-label" data-i18n="nav_masterclasses">Masterclasses</span>
-            <a href="https://cfipc.com/winter-masterclass/" class="mobile-link" data-i18n="nav_winter">Winter Masterclass</a>
-            <a href="https://cfipc.com/spring-masterclass/" class="mobile-link" data-i18n="nav_spring">Spring Masterclass</a>
-            <a href="https://www.masterclass-volodos.com/" class="mobile-link" data-i18n="nav_volodos">Volodos Masterclass</a>
+            <a href="/winter-masterclass/" class="mobile-link" data-i18n="nav_winter">Winter Masterclass</a>
+            <a href="/autumn-masterclass/" class="mobile-link" data-i18n="nav_autumn">Autumn Masterclass</a>
+            <a href="https://www.masterclass-volodos.com/" class="mobile-link" target="_blank" data-i18n="nav_volodos">Volodos Masterclass</a>
         </div>
 
         <div class="mobile-group">
-            <a href="https://cfipc.com/concerts/" class="mobile-label" style="border-bottom: none; margin-bottom: 0;" data-i18n="nav_concerts">Concerts</a>
+            <span class="mobile-label" data-i18n="nav_concerts_label">Concerts</span>
+            <a href="/concerts/" class="mobile-link" data-i18n="nav_concerts">Concerts</a>
         </div>
 
         <div class="mobile-group">
-            <span class="mobile-label" data-i18n="nav_gallery">Gallery</span>
-            <a href="https://cfipc.com/media/" class="mobile-link" data-i18n="nav_media">Media</a>
-            <a href="https://cfipc.com/gallery/" class="mobile-link" data-i18n="nav_pictures">Pictures</a>
+            <span class="mobile-label" data-i18n="nav_gallery_label">Gallery</span>
+            <a href="/media/" class="mobile-link" data-i18n="nav_media">Media</a>
+            <a href="/gallery/" class="mobile-link" data-i18n="nav_pictures">Pictures</a>
         </div>
 
         <div class="mobile-group">
             <span class="mobile-label" data-i18n="nav_about_label">About</span>
-            <a href="https://cfipc.com/contact/" class="mobile-link" data-i18n="nav_contact">Contact Us</a>
-            <a href="https://cfipc.com/about/" class="mobile-link" data-i18n="nav_legacy">Legacy</a>
-            <a href="https://cfipc.com/partners/" class="mobile-link" data-i18n="nav_partners">Partners</a>
+            <a href="/contact/" class="mobile-link" data-i18n="nav_contact">Contact Us</a>
+            <a href="/about/" class="mobile-link" data-i18n="nav_legacy">Legacy</a>
+            <a href="/partnership/" class="mobile-link" data-i18n="nav_partners">Partners</a>
         </div>
 
-        <a href="https://cfipc.com/" class="mt-8 text-copper text-sm uppercase tracking-[0.3em] font-bold" data-i18n="nav_home">Return to Home</a>
+        <a href="/" class="mt-8 text-copper text-sm uppercase tracking-[0.3em] font-bold" data-i18n="nav_home">Home</a>
     </div>
 
     <!-- Main Navigation Header -->
@@ -308,67 +320,73 @@
             <div class="flex justify-between items-center h-32 md:h-48">
                 <!-- Left Navigation -->
                 <div class="flex-1 flex justify-start items-center">
-                    <button class="md:hidden flex flex-col items-center justify-center space-y-1 p-2" onclick="toggleMobileMenu()">
+                    <button class="md:hidden flex flex-col items-center justify-center space-y-1 p-2" onclick="toggleMobileMenu()" aria-label="Open menu">
+                        <div class="w-6 h-[1.5px] bg-black"></div>
                         <div class="w-6 h-[1.5px] bg-black"></div>
                         <div class="w-6 h-[1.5px] bg-black"></div>
                     </button>
 
-                    <div class="hidden md:flex items-center space-x-10 lg:space-x-12">
+                    <div class="hidden md:flex items-center space-x-8 lg:space-x-10">
                         <div class="dropdown-container">
-                            <a href="https://cfipc.com/" class="nav-link" onclick="handleNavClick(event, this)">
-                                <span data-i18n="nav_competition">Competition</span> 
+                            <a href="/" class="nav-link" onclick="handleNavClick(event, this)">
+                                <span data-i18n="nav_competition">Competition</span>
                                 <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
                             </a>
                             <div class="dropdown-menu">
-                                <a href="https://cfipc.com/rules/" class="dropdown-item" data-i18n="nav_rules">Rules</a>
-                                <a href="https://cfipc.com/prizes/" class="dropdown-item" data-i18n="nav_prizes">Prizes</a>
-                                <a href="https://cfipc.com/application/" class="dropdown-item" data-i18n="nav_application">Application</a>
-                                <a href="https://cfipc.com/jury/" class="dropdown-item" data-i18n="nav_jury">Jury</a>
-                                <a href="https://cfipc.com/laureates/" class="dropdown-item" data-i18n="nav_laureates">Laureates</a>
+                                <a href="/rules/" class="dropdown-item" data-i18n="nav_rules">Rules</a>
+                                <a href="/prizes/" class="dropdown-item" data-i18n="nav_prizes">Prizes</a>
+                                <a href="/application/" class="dropdown-item" data-i18n="nav_application">Application</a>
+                                <a href="/jury/" class="dropdown-item" data-i18n="nav_jury">Jury</a>
+                                <a href="/laureates/" class="dropdown-item" data-i18n="nav_laureates">Laureates</a>
                             </div>
                         </div>
                         <div class="dropdown-container">
-                            <a href="https://cfipc.com/winter-masterclass/" class="nav-link" onclick="handleNavClick(event, this)">
-                                <span data-i18n="nav_masterclasses">Masterclasses</span> 
+                            <a href="/winter-masterclass/" class="nav-link" onclick="handleNavClick(event, this)">
+                                <span data-i18n="nav_masterclasses">Masterclasses</span>
                                 <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
                             </a>
                             <div class="dropdown-menu">
-                                <a href="https://cfipc.com/winter-masterclass/" class="dropdown-item" data-i18n="nav_winter">Winter Masterclass</a>
-                                <a href="https://cfipc.com/spring-masterclass/" class="dropdown-item" data-i18n="nav_spring">Spring Masterclass</a>
-                                <a href="https://www.masterclass-volodos.com/" class="dropdown-item" data-i18n="nav_volodos">Volodos Masterclass</a>
+                                <a href="/winter-masterclass/" class="dropdown-item" data-i18n="nav_winter">Winter Masterclass</a>
+                                <a href="/autumn-masterclass/" class="dropdown-item" data-i18n="nav_autumn">Autumn Masterclass</a>
+                                <a href="https://www.masterclass-volodos.com/" class="dropdown-item" target="_blank" data-i18n="nav_volodos">Volodos Masterclass</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Middle Logo -->
-                <a href="https://cfipc.com/" class="brand-logo px-2">
-                    <img src="https://cfipc.com/Logo26.png" alt="CFIPC Logo" class="logo-image">
+                <a href="/" class="brand-logo px-2">
+                    <img src="/Logo26.png" alt="César Franck International Piano Competition Logo" class="logo-image" onerror="this.style.display='none'; document.getElementById('fallback-logo').style.display='block';">
+                    <div id="fallback-logo" class="hidden text-center">
+                        <span class="serif italic text-2xl text-copper">CFIPC</span>
+                    </div>
                 </a>
 
                 <!-- Right Navigation -->
                 <div class="flex-1 flex justify-end items-center">
-                    <div class="hidden md:flex items-center space-x-10 lg:space-x-12">
-                        <a href="https://cfipc.com/concerts/" class="nav-link" data-i18n="nav_concerts">Concerts</a>
+                    <div class="hidden md:flex items-center space-x-8 lg:space-x-10">
+                        <a href="/concerts/" class="nav-link" data-i18n="nav_concerts">Concerts</a>
+
                         <div class="dropdown-container">
-                            <a href="#" class="nav-link" onclick="handleNavClick(event, this)">
-                                <span data-i18n="nav_gallery">Gallery</span> 
+                            <a href="/gallery/" class="nav-link" onclick="handleNavClick(event, this)">
+                                <span data-i18n="nav_gallery">Gallery</span>
                                 <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
                             </a>
                             <div class="dropdown-menu">
-                                <a href="https://cfipc.com/media/" class="dropdown-item" data-i18n="nav_media">Media</a>
-                                <a href="https://cfipc.com/gallery/" class="dropdown-item" data-i18n="nav_pictures">Pictures</a>
+                                <a href="/media/" class="dropdown-item" data-i18n="nav_media">Media</a>
+                                <a href="/gallery/" class="dropdown-item" data-i18n="nav_pictures">Pictures</a>
                             </div>
                         </div>
+
                         <div class="dropdown-container">
-                            <a href="#" class="nav-link" onclick="handleNavClick(event, this)">
-                                <span data-i18n="nav_about">About</span> 
+                            <a href="/about/" class="nav-link" onclick="handleNavClick(event, this)">
+                                <span data-i18n="nav_about">About</span>
                                 <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
                             </a>
                             <div class="dropdown-menu">
-                                <a href="https://cfipc.com/contact/" class="dropdown-item" data-i18n="nav_contact">Contact Us</a>
-                                <a href="https://cfipc.com/about/" class="dropdown-item" data-i18n="nav_legacy">Legacy</a>
-                                <a href="https://cfipc.com/partners/" class="dropdown-item" data-i18n="nav_partners">Partners</a>
+                                <a href="/contact/" class="dropdown-item" data-i18n="nav_contact">Contact Us</a>
+                                <a href="/about/" class="dropdown-item" data-i18n="nav_legacy">Legacy</a>
+                                <a href="/partnership/" class="dropdown-item" data-i18n="nav_partners">Partners</a>
                             </div>
                         </div>
                     </div>
@@ -853,10 +871,10 @@
                             <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-16">
                                 <div class="laureate-category-group">
                                     <h4 class="text-4xl serif italic text-copper mb-8 pb-2 border-b border-copper/20" data-i18n="cat_a">Category A</h4>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_1">1st Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=UgtvD9CpveM" target="_blank" class="hover:text-copper transition-colors">Shan Liu (New Zealand)</a></p></div>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_2">2nd Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=Bup_88XGTJI&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Pei Lin Oisin Pu (Ireland)</a></p></div>
-                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=d2otZ5UeAmM&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Akari Bastiaens (Belgium)</a></p></div>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=lia4xUusII4" target="_blank" class="hover:text-copper transition-colors">Mio Nakamura (Japan)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_1">1st Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=UgtvD9CpveM" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Shan Liu (New Zealand)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_2">2nd Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=Bup_88XGTJI&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Pei Lin Oisin Pu (Ireland)</a></p></div>
+                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=d2otZ5UeAmM&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Akari Bastiaens (Belgium)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=lia4xUusII4" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Mio Nakamura (Japan)</a></p></div>
                                     <div class="winner-item"><span class="winner-rank" data-i18n="prize_finalist">Finalist</span><p class="winner-name">Hrisiana Ivan Savova (Bulgaria)</p></div>
                                     <div class="winner-item"><span class="winner-rank" data-i18n="prize_finalist">Finalist</span><p class="winner-name">Sophie Elizabeth Wagner (Germany)</p></div>
                                     <div class="winner-item"><span class="winner-rank" data-i18n="prize_finalist">Finalist</span><p class="winner-name">Linda Yuan (Germany)</p></div>
@@ -864,26 +882,26 @@
                                 </div>
                                 <div class="laureate-category-group">
                                     <h4 class="text-4xl serif italic text-copper mb-8 pb-2 border-b border-copper/20" data-i18n="cat_b">Category B</h4>
-                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_1_ex">1st Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=pARA8fk-gQU&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Anastasiya Shymchak (Belarus)</a></p></div>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_1_ex">1st Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=IqwsBx48jtM" target="_blank" class="hover:text-copper transition-colors">Manuel Nicolás Margineanu (Romania)</a></p></div>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_2">2nd Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=xvImAbMMYVY" target="_blank" class="hover:text-copper transition-colors">Ana Sofia Chereches (Romania)</a></p></div>
-                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=AXLIYQLKtDg&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Yu Chen Chen (Taiwan ROC)</a></p></div>
-                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=gmNVx1prWhg&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Emma Guercio (Italy)</a></p></div>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=lW0tfW0VA_8" target="_blank" class="hover:text-copper transition-colors">Maria-Louisa Van Staden (Romania)</a></p></div>
+                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_1_ex">1st Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=pARA8fk-gQU&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Anastasiya Shymchak (Belarus)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_1_ex">1st Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=IqwsBx48jtM" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Manuel Nicolás Margineanu (Romania)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_2">2nd Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=xvImAbMMYVY" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Ana Sofia Chereches (Romania)</a></p></div>
+                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=AXLIYQLKtDg&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Yu Chen Chen (Taiwan ROC)</a></p></div>
+                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=gmNVx1prWhg&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Emma Guercio (Italy)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=lW0tfW0VA_8" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Maria-Louisa Van Staden (Romania)</a></p></div>
                                 </div>
                                 <div class="laureate-category-group">
                                     <h4 class="text-4xl serif italic text-copper mb-8 pb-2 border-b border-copper/20" data-i18n="cat_c">Category C</h4>
-                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_1_ex">1st Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=voNqAYNjLt8&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Zsombor Kemény (Hungary)</a></p></div>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_1_ex">1st Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=-CwQ8WvdGYs&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Ildikó Rozsonits (Hungary)</a></p></div>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_2">2nd Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=d14imV0MDms&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Ziyue Zeng (China)</a></p></div>
-                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=hT5n6jrBl9Q" target="_blank" class="hover:text-copper transition-colors">Constant Despres (France)</a></p></div>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=lonI8Gd6gf0&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Monan Jülch (Germany)</a></p></div>
+                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_1_ex">1st Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=voNqAYNjLt8&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Zsombor Kemény (Hungary)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_1_ex">1st Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=-CwQ8WvdGYs&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Ildikó Rozsonits (Hungary)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_2">2nd Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=d14imV0MDms&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Ziyue Zeng (China)</a></p></div>
+                                    <div class="winner-item no-border"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=hT5n6jrBl9Q" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Constant Despres (France)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_3_ex">3rd Prize ex-aequo</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=lonI8Gd6gf0&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Monan Jülch (Germany)</a></p></div>
                                 </div>
                                 <div class="laureate-category-group">
                                     <h4 class="text-4xl serif italic text-copper mb-8 pb-2 border-b border-copper/20" data-i18n="cat_d">Category D</h4>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_1">1st Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=0dPmX22_Oi0&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Stefan Macovei (Romania)</a></p></div>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_2">2nd Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=7v4Y9eLCjvU&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Qianchu Guo (China)</a></p></div>
-                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_3">3rd Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=YqJulZTn_G8&feature=youtu.be" target="_blank" class="hover:text-copper transition-colors">Anna McCargow (UK/Russia)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_1">1st Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=0dPmX22_Oi0&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Stefan Macovei (Romania)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_2">2nd Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=7v4Y9eLCjvU&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Qianchu Guo (China)</a></p></div>
+                                    <div class="winner-item"><span class="winner-rank" data-i18n="prize_3">3rd Prize</span><p class="winner-name"><a href="https://www.youtube.com/watch?v=YqJulZTn_G8&feature=youtu.be" target="_blank" rel="noopener" class="hover:text-copper transition-colors">Anna McCargow (UK/Russia)</a></p></div>
                                     <div class="winner-item"><span class="winner-rank" data-i18n="prize_finalist">Finalist</span><p class="winner-name">Abraham Hernandez Rosado (Portugal)</p></div>
                                     <div class="winner-item"><span class="winner-rank" data-i18n="prize_finalist">Finalist</span><p class="winner-name">Feiyi Liao (China)</p></div>
                                     <div class="winner-item"><span class="winner-rank" data-i18n="prize_finalist">Finalist</span><p class="winner-name">Ivana Damjanov Ilic (Serbia)</p></div>
@@ -1316,10 +1334,10 @@
     <footer class="bg-[#1B2A27] pt-24 pb-12 px-8">
         <div class="max-w-[1400px] mx-auto flex flex-col items-center gap-10">
             <div class="flex gap-6">
-                <a href="https://www.facebook.com/cfipc" target="_blank" class="social-circle-footer" aria-label="Facebook">
+                <a href="https://www.facebook.com/cfipc" target="_blank" rel="noopener" class="social-circle-footer" aria-label="Facebook">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
                 </a>
-                <a href="https://www.instagram.com/cfipc_official/" target="_blank" class="social-circle-footer" aria-label="Instagram">
+                <a href="https://www.instagram.com/cfipc_official/" target="_blank" rel="noopener" class="social-circle-footer" aria-label="Instagram">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                 </a>
                 <a href="mailto:office@cfipc.com" class="social-circle-footer" aria-label="Email">
@@ -1359,9 +1377,11 @@
                 nav_laureates: "Laureates",
                 nav_masterclasses: "Masterclasses",
                 nav_winter: "Winter Masterclass",
-                nav_spring: "Spring Masterclass",
+                nav_autumn: "Autumn Masterclass",
                 nav_volodos: "Volodos Masterclass",
+                nav_concerts_label: "Concerts",
                 nav_concerts: "Concerts",
+                nav_gallery_label: "Gallery",
                 nav_about: "About",
                 nav_about_label: "About",
                 nav_contact: "Contact Us",
@@ -1370,7 +1390,7 @@
                 nav_gallery: "Gallery",
                 nav_media: "Media",
                 nav_pictures: "Pictures",
-                nav_home: "Return to Home",
+                nav_home: "Home",
                 laur_tag: "Historical Archive",
                 laur_title: "Laureates",
                 cat_a: "Category A",
@@ -1398,9 +1418,11 @@
                 nav_laureates: "Lauréats",
                 nav_masterclasses: "Masterclasses",
                 nav_winter: "Masterclass d'Hiver",
-                nav_spring: "Masterclass de Printemps",
+                nav_autumn: "Masterclass d'Automne",
                 nav_volodos: "Masterclass Volodos",
+                nav_concerts_label: "Concerts",
                 nav_concerts: "Concerts",
+                nav_gallery_label: "Galerie",
                 nav_about: "À propos",
                 nav_about_label: "À propos",
                 nav_contact: "Contactez-nous",
@@ -1409,7 +1431,7 @@
                 nav_gallery: "Galerie",
                 nav_media: "Médias",
                 nav_pictures: "Photos",
-                nav_home: "Retour à l'accueil",
+                nav_home: "Accueil",
                 laur_tag: "Archive Historique",
                 laur_title: "Lauréats",
                 cat_a: "Catégorie A",
@@ -1437,18 +1459,20 @@
                 nav_laureates: "Laureaten",
                 nav_masterclasses: "Masterclasses",
                 nav_winter: "Winter Masterclass",
-                nav_spring: "Lente Masterclass",
+                nav_autumn: "Herfst Masterclass",
                 nav_volodos: "Volodos Masterclass",
+                nav_concerts_label: "Concerten",
                 nav_concerts: "Concerten",
+                nav_gallery_label: "Galerij",
                 nav_about: "Over Ons",
                 nav_about_label: "Over Ons",
                 nav_contact: "Contact",
                 nav_legacy: "Erfenis",
                 nav_partners: "Partners",
-                nav_gallery: "Gallerij",
+                nav_gallery: "Galerij",
                 nav_media: "Media",
                 nav_pictures: "Foto's",
-                nav_home: "Terug naar Home",
+                nav_home: "Thuis",
                 laur_tag: "Historisch Archief",
                 laur_title: "Laureaten",
                 cat_a: "Categorie A",
@@ -1476,9 +1500,11 @@
                 nav_laureates: "Preisträger",
                 nav_masterclasses: "Meisterkurse",
                 nav_winter: "Winter-Meisterkurs",
-                nav_spring: "Frühlings-Meisterkurs",
+                nav_autumn: "Herbst-Meisterkurs",
                 nav_volodos: "Volodos Meisterkurs",
+                nav_concerts_label: "Konzerte",
                 nav_concerts: "Konzerte",
+                nav_gallery_label: "Galerie",
                 nav_about: "Über Uns",
                 nav_about_label: "Über Uns",
                 nav_contact: "Kontakt",
@@ -1487,7 +1513,7 @@
                 nav_gallery: "Galerie",
                 nav_media: "Medien",
                 nav_pictures: "Bilder",
-                nav_home: "Zur Startseite",
+                nav_home: "Startseite",
                 laur_tag: "Historisches Archiv",
                 laur_title: "Preisträger",
                 cat_a: "Kategorie A",
@@ -1515,9 +1541,11 @@
                 nav_laureates: "Vincitori",
                 nav_masterclasses: "Masterclass",
                 nav_winter: "Masterclass Invernale",
-                nav_spring: "Masterclass Primaverile",
+                nav_autumn: "Masterclass Autunnale",
                 nav_volodos: "Masterclass Volodos",
+                nav_concerts_label: "Concerti",
                 nav_concerts: "Concerti",
+                nav_gallery_label: "Galleria",
                 nav_about: "Chi Siamo",
                 nav_about_label: "Chi Siamo",
                 nav_contact: "Contatti",
@@ -1526,7 +1554,7 @@
                 nav_gallery: "Galleria",
                 nav_media: "Media",
                 nav_pictures: "Foto",
-                nav_home: "Torna alla Home",
+                nav_home: "Home",
                 laur_tag: "Archivio Storico",
                 laur_title: "Vincitori",
                 cat_a: "Categoria A",
@@ -1554,9 +1582,11 @@
                 nav_laureates: "Laureados",
                 nav_masterclasses: "Clases Magistrales",
                 nav_winter: "Clase Magistral de Invierno",
-                nav_spring: "Clase Magistral de Primavera",
+                nav_autumn: "Clase Magistral de Otoño",
                 nav_volodos: "Clase Magistral Volodos",
+                nav_concerts_label: "Conciertos",
                 nav_concerts: "Conciertos",
+                nav_gallery_label: "Galería",
                 nav_about: "Acerca de",
                 nav_about_label: "Acerca de",
                 nav_contact: "Contacto",
@@ -1565,7 +1595,7 @@
                 nav_gallery: "Galería",
                 nav_media: "Medios",
                 nav_pictures: "Imágenes",
-                nav_home: "Volver al Inicio",
+                nav_home: "Inicio",
                 laur_tag: "Archivo Histórico",
                 laur_title: "Laureados",
                 cat_a: "Categoría A",
