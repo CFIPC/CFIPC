@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/favicon.png">
     <title>Feedback | César Franck International Piano Competition</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -33,7 +34,8 @@
             to { opacity: 1; transform: translateY(0); }
         }
 
-        .nav-link {
+        .nav-link,
+        .nav-link:visited {
             letter-spacing: 0.12em;
             font-size: 0.9rem;
             font-weight: 700;
@@ -77,7 +79,8 @@
             to { opacity: 1; transform: translate(-50%, 0); } 
         }
 
-        .dropdown-item {
+        .dropdown-item,
+        .dropdown-item:visited {
             display: block;
             padding: 0.8rem 1.5rem;
             font-size: 0.85rem;
@@ -114,7 +117,8 @@
 
         .mobile-group { margin-bottom: 2.5rem; }
         .mobile-label { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-style: italic; color: var(--copper); margin-bottom: 0.5rem; display: block; border-bottom: 1px solid rgba(212, 163, 115, 0.2); }
-        .mobile-link { display: block; padding: 0.75rem 0; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.15em; opacity: 0.8; width: 100%; text-align: left; background: none; border: none; color: inherit; text-decoration: none; }
+        .mobile-link,
+        .mobile-link:visited { display: block; padding: 0.75rem 0; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.15em; opacity: 0.8; width: 100%; text-align: left; background: none; border: none; color: inherit; text-decoration: none; }
 
         .brand-logo {
             text-align: center;
@@ -252,39 +256,39 @@
 
         <div class="mobile-group">
             <span class="mobile-label" data-i18n="nav_competition">Competition</span>
-            <a href="https://cfipc.com/rules/" class="mobile-link" data-i18n="nav_rules">Rules</a>
-            <a href="https://cfipc.com/prizes/" class="mobile-link" data-i18n="nav_prizes">Prizes</a>
-            <a href="https://cfipc.com/application/" class="mobile-link" data-i18n="nav_application">Application</a>
-            <a href="https://cfipc.com/jury/" class="mobile-link" data-i18n="nav_jury">Jury</a>
-            <a href="https://cfipc.com/laureates/" class="mobile-link" data-i18n="nav_laureates">Laureates</a>
+            <a href="/rules/" class="mobile-link" data-i18n="nav_rules">Rules</a>
+            <a href="/prizes/" class="mobile-link" data-i18n="nav_prizes">Prizes</a>
+            <a href="/application/" class="mobile-link" data-i18n="nav_application">Application</a>
+            <a href="/jury/" class="mobile-link" data-i18n="nav_jury">Jury</a>
+            <a href="/laureates/" class="mobile-link" data-i18n="nav_laureates">Laureates</a>
         </div>
 
         <div class="mobile-group">
             <span class="mobile-label" data-i18n="nav_masterclasses">Masterclasses</span>
-            <a href="https://cfipc.com/winter-masterclass/" class="mobile-link" data-i18n="nav_winter">Winter Masterclass</a>
-            <a href="https://cfipc.com/spring-masterclass/" class="mobile-link" data-i18n="nav_spring">Spring Masterclass</a>
+            <a href="/winter-masterclass/" class="mobile-link" data-i18n="nav_winter">Winter Masterclass</a>
+            <a href="/autumn-masterclass/" class="mobile-link" data-i18n="nav_autumn">Autumn Masterclass</a>
             <a href="https://www.masterclass-volodos.com/" class="mobile-link" target="_blank" data-i18n="nav_volodos">Volodos Masterclass</a>
         </div>
 
         <div class="mobile-group">
             <span class="mobile-label" data-i18n="nav_concerts_label">Concerts</span>
-            <a href="https://cfipc.com/concerts/" class="mobile-link" data-i18n="nav_concerts_link">Concerts</a>
+            <a href="/concerts/" class="mobile-link" data-i18n="nav_concerts_link">Concerts</a>
         </div>
 
         <div class="mobile-group">
             <span class="mobile-label" data-i18n="nav_gallery_label">Gallery</span>
-            <a href="https://cfipc.com/media/" class="mobile-link" data-i18n="nav_media">Media</a>
-            <a href="https://cfipc.com/gallery/" class="mobile-link" data-i18n="nav_pictures">Pictures</a>
+            <a href="/media/" class="mobile-link" data-i18n="nav_media">Media</a>
+            <a href="/gallery/" class="mobile-link" data-i18n="nav_pictures">Pictures</a>
         </div>
 
         <div class="mobile-group">
             <span class="mobile-label" data-i18n="nav_about_label">About</span>
-            <a href="https://cfipc.com/contact/" class="mobile-link" data-i18n="nav_contact">Contact Us</a>
-            <a href="https://cfipc.com/about/" class="mobile-link" data-i18n="nav_legacy">Legacy</a>
-            <a href="https://cfipc.com/partnership/" class="mobile-link" data-i18n="nav_partners">Partners</a>
+            <a href="/contact/" class="mobile-link" data-i18n="nav_contact">Contact Us</a>
+            <a href="/about/" class="mobile-link" data-i18n="nav_legacy">Legacy</a>
+            <a href="/partnership/" class="mobile-link" data-i18n="nav_partners">Partners</a>
         </div>
 
-        <a href="https://cfipc.com/" class="mt-8 text-copper text-sm uppercase tracking-[0.3em] font-bold text-decoration-none" data-i18n="nav_home">Home</a>
+        <a href="/" class="mt-8 text-copper text-sm uppercase tracking-[0.3em] font-bold text-decoration-none" data-i18n="nav_home">Home</a>
     </div>
 
     <!-- Main Navigation Header -->
@@ -301,26 +305,26 @@
 
                     <div class="hidden md:flex items-center space-x-8 lg:space-x-10">
                         <div class="dropdown-container">
-                            <a href="https://cfipc.com/" class="nav-link" onclick="handleNavClick(event, this)">
+                            <a href="/" class="nav-link" onclick="handleNavClick(event, this)">
                                 <span data-i18n="nav_competition">Competition</span>
                                 <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
                             </a>
                             <div class="dropdown-menu">
-                                <a href="https://cfipc.com/rules/" class="dropdown-item" data-i18n="nav_rules">Rules</a>
-                                <a href="https://cfipc.com/prizes/" class="dropdown-item" data-i18n="nav_prizes">Prizes</a>
-                                <a href="https://cfipc.com/application/" class="dropdown-item" data-i18n="nav_application">Application</a>
-                                <a href="https://cfipc.com/jury/" class="dropdown-item" data-i18n="nav_jury">Jury</a>
-                                <a href="https://cfipc.com/laureates/" class="dropdown-item" data-i18n="nav_laureates">Laureates</a>
+                                <a href="/rules/" class="dropdown-item" data-i18n="nav_rules">Rules</a>
+                                <a href="/prizes/" class="dropdown-item" data-i18n="nav_prizes">Prizes</a>
+                                <a href="/application/" class="dropdown-item" data-i18n="nav_application">Application</a>
+                                <a href="/jury/" class="dropdown-item" data-i18n="nav_jury">Jury</a>
+                                <a href="/laureates/" class="dropdown-item" data-i18n="nav_laureates">Laureates</a>
                             </div>
                         </div>
                         <div class="dropdown-container">
-                            <a href="https://cfipc.com/winter-masterclass/" class="nav-link" onclick="handleNavClick(event, this)">
+                            <a href="/winter-masterclass/" class="nav-link" onclick="handleNavClick(event, this)">
                                 <span data-i18n="nav_masterclasses">Masterclasses</span>
                                 <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
                             </a>
                             <div class="dropdown-menu">
-                                <a href="https://cfipc.com/winter-masterclass/" class="dropdown-item" data-i18n="nav_winter">Winter Masterclass</a>
-                                <a href="https://cfipc.com/spring-masterclass/" class="dropdown-item" data-i18n="nav_spring">Spring Masterclass</a>
+                                <a href="/winter-masterclass/" class="dropdown-item" data-i18n="nav_winter">Winter Masterclass</a>
+                                <a href="/autumn-masterclass/" class="dropdown-item" data-i18n="nav_autumn">Autumn Masterclass</a>
                                 <a href="https://www.masterclass-volodos.com/" class="dropdown-item" target="_blank" data-i18n="nav_volodos">Volodos Masterclass</a>
                             </div>
                         </div>
@@ -328,8 +332,8 @@
                 </div>
 
                 <!-- Center: Logo -->
-                <a href="https://cfipc.com/" class="brand-logo px-2">
-                    <img src="https://cfipc.com/Logo26.png" alt="César Franck International Piano Competition Logo" class="logo-image" onerror="this.style.display='none'; document.getElementById('fallback-logo').style.display='block';">
+                <a href="/" class="brand-logo px-2">
+                    <img src="/Logo26.png" alt="César Franck International Piano Competition Logo" class="logo-image" onerror="this.style.display='none'; document.getElementById('fallback-logo').style.display='block';">
                     <div id="fallback-logo" class="hidden text-center">
                         <span class="serif italic text-2xl text-copper">CFIPC</span>
                     </div>
@@ -338,28 +342,28 @@
                 <!-- Right: Concerts, Gallery, About -->
                 <div class="flex-1 flex justify-end items-center">
                     <div class="hidden md:flex items-center space-x-8 lg:space-x-10">
-                        <a href="https://cfipc.com/concerts/" class="nav-link" data-i18n="nav_concerts_link">Concerts</a>
+                        <a href="/concerts/" class="nav-link" data-i18n="nav_concerts_link">Concerts</a>
 
                         <div class="dropdown-container">
-                            <a href="https://cfipc.com/gallery/" class="nav-link" onclick="handleNavClick(event, this)">
+                            <a href="/gallery/" class="nav-link" onclick="handleNavClick(event, this)">
                                 <span data-i18n="nav_gallery">Gallery</span>
                                 <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
                             </a>
                             <div class="dropdown-menu">
-                                <a href="https://cfipc.com/media/" class="dropdown-item" data-i18n="nav_media">Media</a>
-                                <a href="https://cfipc.com/gallery/" class="dropdown-item" data-i18n="nav_pictures">Pictures</a>
+                                <a href="/media/" class="dropdown-item" data-i18n="nav_media">Media</a>
+                                <a href="/gallery/" class="dropdown-item" data-i18n="nav_pictures">Pictures</a>
                             </div>
                         </div>
 
                         <div class="dropdown-container">
-                            <a href="https://cfipc.com/about/" class="nav-link" onclick="handleNavClick(event, this)">
+                            <a href="/about/" class="nav-link" onclick="handleNavClick(event, this)">
                                 <span data-i18n="nav_about">About</span>
                                 <svg class="w-2.5 h-2.5 ml-1 opacity-40" fill="currentColor" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
                             </a>
                             <div class="dropdown-menu">
-                                <a href="https://cfipc.com/contact/" class="dropdown-item" data-i18n="nav_contact">Contact Us</a>
-                                <a href="https://cfipc.com/about/" class="dropdown-item" data-i18n="nav_legacy">Legacy</a>
-                                <a href="https://cfipc.com/partnership/" class="dropdown-item" data-i18n="nav_partners">Partners</a>
+                                <a href="/contact/" class="dropdown-item" data-i18n="nav_contact">Contact Us</a>
+                                <a href="/about/" class="dropdown-item" data-i18n="nav_legacy">Legacy</a>
+                                <a href="/partnership/" class="dropdown-item" data-i18n="nav_partners">Partners</a>
                             </div>
                         </div>
                     </div>
@@ -392,10 +396,10 @@
     <footer class="bg-[#1B2A27] pt-24 pb-12 px-8">
         <div class="max-w-[1400px] mx-auto flex flex-col items-center gap-10">
             <div class="flex gap-6">
-                <a href="https://www.facebook.com/cfipc" target="_blank" class="social-circle-footer" aria-label="Facebook">
+                <a href="https://www.facebook.com/cfipc" target="_blank" rel="noopener" class="social-circle-footer" aria-label="Facebook">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
                 </a>
-                <a href="https://www.instagram.com/cfipc_official/" target="_blank" class="social-circle-footer" aria-label="Instagram">
+                <a href="https://www.instagram.com/cfipc_official/" target="_blank" rel="noopener" class="social-circle-footer" aria-label="Instagram">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                 </a>
                 <a href="mailto:office@cfipc.com" class="social-circle-footer" aria-label="Email">
@@ -434,7 +438,7 @@
                 nav_laureates: "Laureates",
                 nav_masterclasses: "Masterclasses",
                 nav_winter: "Winter Masterclass",
-                nav_spring: "Spring Masterclass",
+                nav_autumn: "Autumn Masterclass",
                 nav_volodos: "Volodos Masterclass",
                 nav_concerts_label: "Concerts",
                 nav_concerts_link: "Concerts",
@@ -461,7 +465,7 @@
                 nav_laureates: "Lauréats",
                 nav_masterclasses: "Masterclasses",
                 nav_winter: "Masterclass d'Hiver",
-                nav_spring: "Masterclass de Printemps",
+                nav_autumn: "Masterclass d'Automne",
                 nav_volodos: "Masterclass Volodos",
                 nav_concerts_label: "Concerts",
                 nav_concerts_link: "Concerts",
@@ -488,7 +492,7 @@
                 nav_laureates: "Laureaten",
                 nav_masterclasses: "Masterclasses",
                 nav_winter: "Winter Masterclass",
-                nav_spring: "Lente Masterclass",
+                nav_autumn: "Herfst Masterclass",
                 nav_volodos: "Volodos Masterclass",
                 nav_concerts_label: "Concerten",
                 nav_concerts_link: "Concerten",
@@ -515,7 +519,7 @@
                 nav_laureates: "Preisträger",
                 nav_masterclasses: "Meisterkurse",
                 nav_winter: "Winter-Meisterkurs",
-                nav_spring: "Frühlings-Meisterkurs",
+                nav_autumn: "Herbst-Meisterkurs",
                 nav_volodos: "Volodos Meisterkurs",
                 nav_concerts_label: "Konzerte",
                 nav_concerts_link: "Konzerte",
@@ -542,7 +546,7 @@
                 nav_laureates: "Vincitori",
                 nav_masterclasses: "Masterclass",
                 nav_winter: "Masterclass Invernale",
-                nav_spring: "Masterclass Primaverile",
+                nav_autumn: "Masterclass Autunnale",
                 nav_volodos: "Masterclass Volodos",
                 nav_concerts_label: "Concerti",
                 nav_concerts_link: "Concerti",
@@ -569,7 +573,7 @@
                 nav_laureates: "Laureados",
                 nav_masterclasses: "Clases Magistrales",
                 nav_winter: "Clase Magistral de Invierno",
-                nav_spring: "Clase Magistral de Primavera",
+                nav_autumn: "Clase Magistral de Otoño",
                 nav_volodos: "Clase Magistral Volodos",
                 nav_concerts_label: "Conciertos",
                 nav_concerts_link: "Conciertos",
